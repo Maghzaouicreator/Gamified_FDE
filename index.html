@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dojo.css">
 <style>
 /* VOICE everyday, calm and playful: a learning game that feels premium
    IDEA a white page with pixel-art objects; soft pills frame the game, the world is pixel art
@@ -87,6 +88,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 <div class="wrap">
  <nav class="nav" id="nav">
   <button data-v="map"><svg class="ic"><use href="#i-map"/></svg>Map</button>
+  <button data-v="dojo"><svg class="ic"><use href="#i-belt"/></svg>Dojo</button>
   <button data-v="arena"><svg class="ic"><use href="#i-swords"/></svg>Arena</button>
   <button data-v="quests" class="mob"><svg class="ic"><use href="#i-target"/></svg>Quests</button>
   <button data-v="league"><svg class="ic"><use href="#i-trophy"/></svg>League</button>
@@ -222,6 +224,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .dot{width:10px;height:10px;border-radius:50%;background:var(--ok);display:inline-block;box-shadow:0 0 0 0 var(--ok);animation:ping 1.6s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px transparent}}
 </style>
+ <section class="view" id="v-dojo"></section>
  <section class="view pg" id="v-arena"></section>
  <section class="view pg" id="v-quests"></section>
  <section class="view pg" id="v-league"></section>
@@ -530,7 +533,7 @@ function renderMap(){renderDeskBox();const cur=currentRegion();const done=totalD
   let segs='';for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];const lit=isDone(r,it[i-1]);segs+=`<path d="M${a.x} ${a.y} C ${a.x} ${(a.y+b.y)/2}, ${b.x} ${(a.y+b.y)/2}, ${b.x} ${b.y}" stroke="${lit?'#FFC93C':'#DCDCDC'}" stroke-width="${lit?6:4}" stroke-dasharray="${lit?'0':'1 12'}" stroke-linecap="round" fill="none"/>`}
   let h=`<svg class="ln">${segs}</svg>`;
   it.forEach((x,i)=>{const p=pts[i];const half=x.t==='boss'?50:38,rr=W-p.x-half-14,rl=p.x-half-14,side=rr>=rl?'r':'l',lw=Math.max(70,Math.min(150,(side==='r'?rr:rl)-6));let cls='nd',inner='',lbl='',st='';
-   if(x.t==='node'){const dn=S.nodes[x.n.id],av=nodeAvail(r,x.i);cls+=dn?' done':av?'':' lock';inner=`<svg class="ndb"><use href="#b-${dn?'done':av?'cur':'lock'}"/></svg><span class="ndg">${dn?ic('check'):av?ic('star'):ic('lock')}</span>`;if(dn){inner+=`<span class="crw">${Array.from({length:3},(_,k)=>`<svg class="ic" style="opacity:${k<dn.crowns?1:.25}"><use href="#i-crown"/></svg>`).join('')}</span>`;if(cracked(x.n.id))inner+=`<span class="crk">${ic('crack')}</span>`}lbl=x.n.t;st=dn?'done':av?'avail':'lock'}
+   if(x.t==='node'){const dn=S.nodes[x.n.id],av=nodeAvail(r,x.i);cls+=dn?' done':av?'':' lock';inner=`<svg class="ndb"><use href="#b-${dn?'done':av?'cur':'lock'}"/></svg><span class="ndg">${dn?ic('check'):av?ic('star'):ic('lock')}</span>${window.DJ&&DJ.has&&DJ.has(x.n.id)?`<span class="ndj" title="Hands-on Dojo training">${ic('belt')}</span>`:''}`;if(dn){inner+=`<span class="crw">${Array.from({length:3},(_,k)=>`<svg class="ic" style="opacity:${k<dn.crowns?1:.25}"><use href="#i-crown"/></svg>`).join('')}</span>`;if(cracked(x.n.id))inner+=`<span class="crk">${ic('crack')}</span>`}lbl=x.n.t;st=dn?'done':av?'avail':'lock'}
    else if(x.t==='chest'){const got=S.chests[x.key],ready=!!S.nodes[r.nodes[x.after].id];cls+=' chest'+(got?' got':ready?' ready':' lock');inner=`<span class="ndg">${ic('chest')}</span>`;lbl=got?'':ready?'Claim!':'Crate';st=got?'done':ready?'avail':'lock'}
    else if(x.t==='proj'){const pr=S.projects[r.id],av=un&&regPct(r)>=.5;cls+=' proj'+(pr&&pr.done?' done':av?'':' lock');inner=`<span class="ndg">${ic('flag')}</span>`;lbl='Field Deployment';st=pr&&pr.done?'done':av?'avail':'lock'}
    else{const bd=S.bosses[r.id],av=un&&regDone(r);cls+=' boss'+(bd?' done':av?'':' lock');inner=`<svg class="ndb"><use href="#b-${bd?'bossdone':'boss'}"/></svg><span class="ndg">${ic(bd?'crown':'boss')}</span>`;lbl='BOSS: '+r.boss.name;st=bd?'done':av?'avail':'lock'}
@@ -554,8 +557,8 @@ const RICON={video:['video','#ff4b55'],article:['book','#2f8fff'],course:['cap',
 function mission(r,n,mode='learn'){const dn=S.nodes[n.id];let step=mode==='review'?2:0;let quizRes=null;const p=layer(`${closeBtn}<div id="mbody"></div>`,'full');const body=$('#mbody',p);
  const head=()=>`<div class="mh" style="--rc:${r.color}"><small>${esc(r.name)} · ${mode==='review'?'Mastery review':'Mission '+(r.nodes.indexOf(n)+1)+' of '+r.nodes.length}</small><h2>${esc(n.t)}</h2><div class="steps">${['Briefing','Intel','Trial','Debrief'].map((s,i)=>`<span class="${i===step?'on':i<step?'dn':''}">${i+1}. ${s}</span>`).join('')}</div></div>`;
  const draw=()=>{SFX.whoosh();
-  if(step===0){body.innerHTML=head()+`<p class="desc">${esc(n.d)}</p><div class="chips2">${TTS?`<button id="tts">${ic('sound')} Play briefing</button>`:''}${AI?`<button id="askS">${ic('brain')} Ask Sensei about this</button>`:''}<span class="pill">${ic('bolt')} Why it matters: ${esc(r.tag)}</span></div><div class="foot"><span class="muted">Intel: ${n.r.length} resources · +10 XP each</span><button class="btn" id="nx">Gather intel ${ic('play')}</button></div>`;
-   $('#nx',body).onclick=()=>{step=1;draw()};const t=$('#tts',body);t&&(t.onclick=()=>speak(n.t+'. '+n.d,t));const a=$('#askS',body);a&&(a.onclick=()=>sensei(r,n))}
+  if(step===0){body.innerHTML=head()+`<p class="desc">${esc(n.d)}</p>${window.DJ&&DJ.cta?DJ.cta(n):''}<div class="chips2">${TTS?`<button id="tts">${ic('sound')} Play briefing</button>`:''}${AI?`<button id="askS">${ic('brain')} Ask Sensei about this</button>`:''}<span class="pill">${ic('bolt')} Why it matters: ${esc(r.tag)}</span></div><div class="foot"><span class="muted">Intel: ${n.r.length} resources · +10 XP each</span><button class="btn" id="nx">Gather intel ${ic('play')}</button></div>`;
+   $('#nx',body).onclick=()=>{step=1;draw()};window.DJ&&DJ.bind&&DJ.bind(body,()=>p.parentElement._close());const t=$('#tts',body);t&&(t.onclick=()=>speak(n.t+'. '+n.d,t));const a=$('#askS',body);a&&(a.onclick=()=>sensei(r,n))}
   else if(step===1){body.innerHTML=head()+`<p class="muted" style="margin-top:0">Open any resource to bank XP. Pick a video if you're tired, an article if you're focused. You can also go straight to the trial.</p>${n.r.map((x,i)=>{const[ii,cc]=RICON[x.type]||RICON.article;const got=S.intel[x.url];return `<a class="res ${got?'got':''} ${x.x?'leg':''}" href="${x.url.startsWith('https://')?esc(x.url):'#'}" target="_blank" rel="noopener" data-i="${i}"><span class="ri" style="--rcol:${cc}">${ic(ii)}</span><span class="grow"><b>${esc(x.title)}</b><small>${x.x?'Legendary pick · ':''}${esc(x.type)}</small></span><span class="xp">${got?ic('check'):'+10 XP'}</span></a>`}).join('')}<div class="foot"><button class="btn w sm" id="foc">${ic('clock')}Start a focus timer</button><button class="btn" id="nx">Take the trial ${ic('swords')}</button></div>`;
    $$('.res',body).forEach(a=>a.addEventListener('click',()=>{const x=n.r[+a.dataset.i];if(!S.intel[x.url]){S.intel[x.url]=1;S.stats.intel++;const b=a.getBoundingClientRect();award(10,r.id,{x:b.right-90,y:b.top});SFX.coin();questTick('intel');a.classList.add('got');a.querySelector('.xp').innerHTML=ic('check')}}));
    $('#nx',body).onclick=()=>{step=2;draw()};$('#foc',body).onclick=()=>focusTimer()}
@@ -784,9 +787,9 @@ function renderSide(){const s=$('#side');if(!s||!D)return;const live=PEERS.filte
  $('#sl').onclick=()=>go('league');$('#sq1').onclick=lightning;const q2=$('#sq2');q2&&(q2.onclick=()=>sensei(null,null))}
 
 /* ======================= routing ======================= */
-const VIEWS=['map','arena','quests','league','shop','profile'];
+const VIEWS=['map','dojo','arena','quests','league','shop','profile'];
 function go(v){if(!VIEWS.includes(v))v='map';VIEW=v;if(location.hash!=='#'+v){try{history.replaceState(null,'','#'+v)}catch{}}$$('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+v));$$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v));renderView();if(v!=='map')scrollTo({top:0})}
-function renderView(){if(VIEW==='map')renderMap();else if(VIEW==='arena')renderArena();else if(VIEW==='quests')renderQuests();else if(VIEW==='league')renderLeague();else if(VIEW==='shop')renderShop();else renderProfile()}
+function renderView(){if(VIEW==='map')renderMap();else if(VIEW==='dojo'){window.DJ&&DJ.render?DJ.render():0}else if(VIEW==='arena')renderArena();else if(VIEW==='quests')renderQuests();else if(VIEW==='league')renderLeague();else if(VIEW==='shop')renderShop();else renderProfile()}
 function renderAll(){renderHUD();renderView();renderSide()}
 $$('#nav button').forEach(b=>b.onclick=()=>{SFX.tap();go(b.dataset.v)});
 addEventListener('hashchange',()=>go(location.hash.slice(1)));
@@ -832,7 +835,7 @@ async function deskInit(){try{DESK=await (window.claude?.use?window.claude.use('
  document.documentElement.classList.add('desk');let plat='';try{plat=await DESK.os.platform()}catch{}if(plat==='darwin')document.documentElement.classList.add('mac');
  DESK.app.dock.setIcon(drawIcon()).catch(()=>{});
  if(plat==='darwin'){try{const o=await DESK.window.getOptions();if(o.applied.titleBarStyle!=='hiddenInset'||o.applied.minWidth!==380)await DESK.window.setOptions({titleBarStyle:'hiddenInset',minWidth:380,minHeight:560})}catch{}}
- const nav=[['Map','map','1'],['Arena','arena','2'],['Quests','quests','3'],['League','league','4'],['Shop','shop','5'],['Operative file','profile','6']];
+ const nav=[['Map','map','1'],['Dojo','dojo','7'],['Arena','arena','2'],['Quests','quests','3'],['League','league','4'],['Shop','shop','5'],['Operative file','profile','6']];
  DESK.Menu.setApplicationMenu([{label:'Campaign',submenu:[{label:'Continue mission',accelerator:'CmdOrCtrl+Enter',click:continueMission},{label:'Lightning Round',accelerator:'CmdOrCtrl+L',click:()=>lightning()},{label:'Ask Sensei',accelerator:'CmdOrCtrl+K',click:()=>AI?sensei(null,null):toast('Sensei needs Claude, which is off in this window.','brain')},{type:'separator'},...nav.map(([l,v,k])=>({label:l,accelerator:'CmdOrCtrl+'+k,click:()=>go(v)})),{type:'separator'},{label:'Toggle sound',accelerator:'CmdOrCtrl+M',click:()=>{S.sound=!S.sound;save();renderHUD()}}]},{role:'editMenu'}]).catch(()=>{});
  try{PERM=await DESK.permissions.state()}catch{PERM={}}
  perks();renderDeskBox();setInterval(nudge,60000);setTimeout(nudge,4000)}
@@ -867,8 +870,10 @@ async function start(hotData){S=load();if(hotData&&hotData.xp>S.xp)S=merge(hotDa
  try{const[r,sp]=await Promise.all([fetch('data.json'),fetch('sprite.svg')]);D=await r.json();$('#sprite defs').innerHTML=await sp.text()}catch(e){$('#map').innerHTML='<div class="card">Could not load the campaign data. Reload the page.</div>';return}
  D.regions.forEach(r=>{R[r.id]=r;r.nodes.forEach(n=>NODE[n.id]={r:r.id,n})});
  renderHUD();boot2();caps();deskInit()}
+/* bridge for dojo.js (this script is block-scoped) */Object.assign(window,{$,$$,esc,ic,shuffle,rnd,SFX,buzz,closeBtn});Object.defineProperties(window,{S:{get:()=>S,configurable:true},AI:{get:()=>AI,configurable:true},D:{get:()=>D,configurable:true},VIEW:{get:()=>VIEW,configurable:true}});
 const hot=window.claude?.hot;if(hot&&hot.ready)hot.ready(start);else start(hot?.data??null);
 }
 </script>
+<script src="dojo.js"></script>
 </body>
 </html>
