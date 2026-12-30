@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.venv/
+.ruff_cache/
+test-results/
+.DS_Store

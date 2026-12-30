@@ -1,0 +1,2146 @@
+{
+  "agent-architectures": {
+    "title": "Agent Architectures",
+    "desc": "How the loop is organised: a fixed workflow, a planner with workers, or one model choosing each step. More freedom means more flexibility and more ways to go wrong.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is agentic architecture?",
+        "url": "https://www.ibm.com/think/topics/agentic-architecture"
+      },
+      {
+        "type": "article",
+        "title": "AI Agent Architecture: Tutorial & Examples",
+        "url": "https://fme.safe.com/guides/ai-agent-architecture/"
+      },
+      {
+        "type": "video",
+        "title": "AI Agents, Clearly Explained",
+        "url": "https://www.youtube.com/watch?v=FwOTs4UxQS4"
+      }
+    ]
+  },
+  "ai-agents": {
+    "title": "AI Agents",
+    "desc": "A model in a loop with tools and a goal. Start with the smallest amount of freedom that solves the problem, and add more only when tests show it is safe.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated AI Agents Roadmap",
+        "url": "https://roadmap.sh/ai-agents"
+      },
+      {
+        "type": "article",
+        "title": "What are AI Agents? - Agents in Artificial Intelligence Explained",
+        "url": "https://aws.amazon.com/what-is/ai-agents/"
+      },
+      {
+        "type": "article",
+        "title": "AI Agents Explained in Simple Terms for Beginners",
+        "url": "https://www.geeky-gadgets.com/ai-agents-explained-for-beginners/"
+      },
+      {
+        "type": "video",
+        "title": "What are AI Agents?",
+        "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI"
+      }
+    ]
+  },
+  "ai-engineering-skills": {
+    "title": "AI Engineering Skills",
+    "desc": "Building dependable products on top of models you did not train. The craft is in the context, the tools, the checks and the fallbacks around each call.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is an AI Engineer? (And How to Become One)",
+        "url": "https://www.coursera.org/articles/ai-engineer"
+      },
+      {
+        "type": "video",
+        "title": "A Practical Guide To Becoming An AI Engineer (2026)",
+        "url": "https://www.youtube.com/watch?v=oHu_xWe0agI"
+      },
+      {
+        "type": "video",
+        "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+        "url": "https://www.youtube.com/watch?v=qYNweeDHiyU"
+      },
+      {
+        "type": "video",
+        "title": "AI Engineering Vs AI Forward Deployed Engineer(FDE)",
+        "url": "https://www.youtube.com/watch?v=05ZezulZKkQ"
+      }
+    ]
+  },
+  "ai-governance": {
+    "title": "AI Governance",
+    "desc": "Who may use which model, on what data, with whose approval, and what happens when it is wrong. Clear answers speed a project up more than they slow it down.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is AI governance?",
+        "url": "https://www.ibm.com/think/topics/ai-governance"
+      },
+      {
+        "type": "article",
+        "title": "AI Governance Best Practices: How to Build Responsible and Effective AI Programs",
+        "url": "https://www.databricks.com/blog/ai-governance-best-practices-how-build-responsible-and-effective-ai-programs"
+      },
+      {
+        "type": "video",
+        "title": "Security & AI Governance: Reducing Risks in AI Systems",
+        "url": "https://www.youtube.com/watch?v=4QXtObc61Lw"
+      },
+      {
+        "type": "video",
+        "title": "The Importance of AI Governance",
+        "url": "https://www.youtube.com/watch?v=Q020C-Jw0o8"
+      }
+    ]
+  },
+  "airflow": {
+    "title": "Airflow",
+    "desc": "Schedules pipelines written in Python and shows which step ran, failed or is waiting. You are likely to inherit one before you ever create one.",
+    "links": [
+      {
+        "type": "official",
+        "title": "Airflow Docs",
+        "url": "https://airflow.apache.org/docs"
+      },
+      {
+        "type": "opensource",
+        "title": "airflow",
+        "url": "https://github.com/apache/airflow"
+      },
+      {
+        "type": "article",
+        "title": "Building Pipelines In Apache Airflow – For Beginners",
+        "url": "https://towardsdatascience.com/building-pipelines-in-apache-airflow-for-beginners-58f87a1512d5/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration"
+      },
+      {
+        "type": "video",
+        "title": "Airflow Tutorial For Beginners",
+        "url": "https://www.youtube.com/watch?v=IiczxlbQb8s"
+      }
+    ]
+  },
+  "api-security": {
+    "title": "API Security",
+    "desc": "Authenticated does not mean allowed. Check access to each object, validate every input, limit rates and assume anything reachable will be probed.",
+    "links": [
+      {
+        "type": "article",
+        "title": "OWASP Project API Security",
+        "url": "https://owasp.org/API-Security/editions/2023/en/0x00-toc/"
+      }
+    ]
+  },
+  "apis-design": {
+    "title": "APIs Design",
+    "desc": "An API is a promise to other developers. Clear names, predictable errors and a versioning plan decide whether the client's team enjoys using yours or works around it.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated API Design Roadmap",
+        "url": "https://roadmap.sh/api-design"
+      },
+      {
+        "type": "article",
+        "title": "What is API design?",
+        "url": "https://www.ibm.com/think/topics/api-design"
+      },
+      {
+        "type": "video",
+        "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+        "url": "https://www.youtube.com/watch?v=WXsD0ZgxjRw"
+      }
+    ]
+  },
+  "authentication": {
+    "title": "Authentication",
+    "desc": "Proving who is calling. API keys, OAuth flows, single sign-on and signed tokens each fit a different case, and getting one working is often day one of an integration.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Basic Authentication",
+        "url": "https://roadmap.sh/guides/basic-authentication"
+      },
+      {
+        "type": "article",
+        "title": "Session Based Authentication",
+        "url": "https://roadmap.sh/guides/session-based-authentication"
+      },
+      {
+        "type": "article",
+        "title": "Token Based Authentication",
+        "url": "https://roadmap.sh/guides/token-authentication"
+      },
+      {
+        "type": "article",
+        "title": "JWT Authentication",
+        "url": "https://roadmap.sh/guides/jwt-authentication"
+      }
+    ]
+  },
+  "aws": {
+    "title": "AWS",
+    "desc": "The broadest catalogue of cloud services. Start with identity, networking, compute, storage and databases, since nearly everything else is built on those.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated AWS Roadmap",
+        "url": "https://roadmap.sh/aws"
+      },
+      {
+        "type": "official",
+        "title": "AWS Cloud Essentials",
+        "url": "https://aws.amazon.com/getting-started/cloud-essentials/"
+      },
+      {
+        "type": "official",
+        "title": "Overview of Amazon Web Services",
+        "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html"
+      },
+      {
+        "type": "video",
+        "title": "AWS Certified Cloud Practitioner Training 2020 - Full Course",
+        "url": "https://www.youtube.com/watch?v=3hLmDS179YE"
+      }
+    ]
+  },
+  "azure": {
+    "title": "Azure",
+    "desc": "Microsoft's cloud, common in large enterprises that already use Microsoft 365. Expect identity and access to run through Entra ID.",
+    "links": [
+      {
+        "type": "official",
+        "title": "What is Azure?",
+        "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure"
+      },
+      {
+        "type": "official",
+        "title": "Azure Docs",
+        "url": "https://learn.microsoft.com/en-us/azure/?product=popular"
+      },
+      {
+        "type": "video",
+        "title": "Microsoft Azure",
+        "url": "https://www.youtube.com/playlist?list=PLEiEAq2VkUUKihhGvJw05bU8DhoQMn_ni"
+      },
+      {
+        "type": "video",
+        "title": "Microsoft Azure Fundamentals Certification Course",
+        "url": "https://www.youtube.com/watch?v=5abffC-K40c"
+      }
+    ]
+  },
+  "backend-skills": {
+    "title": "Backend",
+    "desc": "The part of a system users never see: handling requests, applying business rules, talking to databases. Most of what an FDE builds first lives here.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is backend? A comprehensive intro to server-side development",
+        "url": "https://alokai.com/blog/what-is-backend"
+      },
+      {
+        "type": "video",
+        "title": "How The Backend Works",
+        "url": "https://www.youtube.com/watch?v=4r6WdaY3SOA"
+      },
+      {
+        "type": "video",
+        "title": "Complete Backend Course",
+        "url": "https://www.youtube.com/watch?v=rOpEN1JDaD0"
+      }
+    ]
+  },
+  "building-eval-pipelines": {
+    "title": "Building Eval Pipelines",
+    "desc": "A repeatable test for behaviour that has no single right answer. Collect real cases, define what good looks like, and run them on every change.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is An Evaluation Pipeline?",
+        "url": "https://arize.com/glossary/evaluation-pipeline/"
+      },
+      {
+        "type": "article",
+        "title": "Automated Regression Testing: The Complete 2026 Guide",
+        "url": "https://roadmap.sh/ai-engineer/automated-regression-testing"
+      },
+      {
+        "type": "video",
+        "title": "LLM Evaluation",
+        "url": "https://www.youtube.com/playlist?list=PLEneLIDJFpcA"
+      }
+    ]
+  },
+  "business-acumen": {
+    "title": "Business Acumen",
+    "desc": "Understand how the customer earns and spends money. It tells you which problem matters and how to explain why your work does.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Business acumen for FDEs: follow the money before you write the first line of code",
+        "url": "https://fdetimes.net/en/guides/fde-business-acumen-follow-the-money/"
+      },
+      {
+        "type": "article",
+        "title": "Business acumen",
+        "url": "https://en.wikipedia.org/wiki/Business_acumen"
+      },
+      {
+        "type": "video",
+        "title": "Business Acumen 101",
+        "url": "https://www.youtube.com/watch?v=JwhPhS26Mos"
+      }
+    ]
+  },
+  "c": {
+    "title": "C++",
+    "desc": "C++ gives you direct control over memory and hardware. It matters when the customer builds devices, trading systems, games or anything where microseconds count.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated C++ Developer Roadmap",
+        "url": "https://roadmap.sh/cpp"
+      },
+      {
+        "type": "article",
+        "title": "Learn C++",
+        "url": "https://www.learncpp.com/"
+      },
+      {
+        "type": "article",
+        "title": "C++ vs. C: When (and when not) to use each language",
+        "url": "https://roadmap.sh/cpp/vs-c"
+      },
+      {
+        "type": "video",
+        "title": "C++ Tutorial for Beginners - Full Course",
+        "url": "https://youtu.be/vLnPwxZdW4Y"
+      }
+    ]
+  },
+  "choosing-model-providers": {
+    "title": "Choosing your Model Provider",
+    "desc": "Compare models on your own test cases, then weigh price, speed, context size and where the customer allows data to go. Leaderboards rarely settle it.",
+    "links": [
+      {
+        "type": "video",
+        "title": "How to Choose Large Language Models: A Developer’s Guide to LLMs",
+        "url": "https://www.youtube.com/watch?v=pYax2rupKEY&t=9s"
+      },
+      {
+        "type": "video",
+        "title": "Choose the right AI model for your use case",
+        "url": "https://www.youtube.com/watch?v=aqWXSShwGO0"
+      }
+    ]
+  },
+  "claude-code": {
+    "title": "Claude Code",
+    "desc": "Anthropic's coding agent. It works across a whole repository from the terminal, an editor or the web: reading files, making edits, running commands and checking its own work.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Claude Code Roadmap",
+        "url": "https://roadmap.sh/claude-code"
+      },
+      {
+        "type": "official",
+        "title": "Claude Code overview",
+        "url": "https://code.claude.com/docs/en/overview"
+      },
+      {
+        "type": "official",
+        "title": "How Claude Code works",
+        "url": "https://code.claude.com/docs/en/how-claude-code-works"
+      },
+      {
+        "type": "video",
+        "title": "CLAUDE CODE FULL COURSE 4 HOURS: Build & Sell (2026)",
+        "url": "https://www.youtube.com/watch?v=QoQBzR1NIqI"
+      }
+    ]
+  },
+  "cloud-platforms": {
+    "title": "Cloud Platforms",
+    "desc": "Rented computing, storage and managed services. The ideas carry over between vendors, so learn one well and the others become a matter of vocabulary.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is cloud computing?",
+        "url": "https://aws.amazon.com/what-is-cloud-computing/"
+      },
+      {
+        "type": "video",
+        "title": "Cloud Computing In 6 Minutes | What Is Cloud Computing?",
+        "url": "https://www.youtube.com/watch?v=M988_fsOSWo"
+      }
+    ]
+  },
+  "codex": {
+    "title": "Codex",
+    "desc": "OpenAI's coding agent, available in the terminal, in editors and in the cloud. Give it a task in a repository and review the change it proposes.",
+    "links": [
+      {
+        "type": "official",
+        "title": "Codex Docs",
+        "url": "https://developers.openai.com/codex"
+      },
+      {
+        "type": "article",
+        "title": "Claude Code or Codex? How to Pick the Right AI Agent",
+        "url": "https://roadmap.sh/claude-code/vs-codex"
+      },
+      {
+        "type": "video",
+        "title": "Codex Crash Course",
+        "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9iDBeA8IyR1IE1kl4w5IDEG"
+      }
+    ]
+  },
+  "communication": {
+    "title": "Communication",
+    "desc": "Say what is happening, what it means and what you need, in words the listener uses. Being clear about bad news early is what earns trust.",
+    "links": [
+      {
+        "type": "article",
+        "title": "6 Strategies to Improve Your Communication Skills as a Software Developer",
+        "url": "https://www.talaera.com/industry-specific-english/communication-skills-software-developers/"
+      },
+      {
+        "type": "article",
+        "title": "Beyond Code: Communication Skills Every Software Engineer Needs",
+        "url": "https://dev.to/thawkin3/beyond-code-communication-skills-every-software-engineer-needs-5714"
+      },
+      {
+        "type": "video",
+        "title": "Talk Like a Strategy Consultant (McKinsey's Culture)",
+        "url": "https://www.youtube.com/watch?v=VtUpRjAqdKM"
+      },
+      {
+        "type": "video",
+        "title": "TALK LIKE A CONSULTANT - Top down communication explained (management consulting skills)",
+        "url": "https://www.youtube.com/watch?v=ppokRtCeuyI"
+      }
+    ]
+  },
+  "containers": {
+    "title": "Containers",
+    "desc": "An app packed together with everything it needs, so it behaves the same on your laptop and on their servers. The fastest cure for \"it works on my machine\".",
+    "links": [
+      {
+        "type": "article",
+        "title": "What are Containers?",
+        "url": "https://cloud.google.com/learn/what-are-containers"
+      },
+      {
+        "type": "video",
+        "title": "What are Containers?",
+        "url": "https://www.youtube.com/playlist?list=PLawsLZMfND4nz-WDBZIj8-nbzGFD4S9oz"
+      }
+    ]
+  },
+  "context-engineering": {
+    "title": "Context Engineering",
+    "desc": "Deciding what the model sees on each call. Too little and it guesses, too much and it loses the thread, so you select, order and trim on purpose.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is Context Engineering? | IBM",
+        "url": "https://www.ibm.com/think/topics/context-engineering"
+      },
+      {
+        "type": "article",
+        "title": "Effective context engineering for AI agents",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      },
+      {
+        "type": "article",
+        "title": "Context Engineering for AI Agents: A Deep Dive",
+        "url": "https://towardsdatascience.com/deep-dive-into-context-engineering-for-ai-agents/"
+      },
+      {
+        "type": "video",
+        "title": "Context engineering explained: What every AI developer should know",
+        "url": "https://www.youtube.com/watch?v=BBPQYtR7oUk"
+      }
+    ]
+  },
+  "css": {
+    "title": "CSS",
+    "desc": "Layout, colour, type and motion. Knowing flexbox, grid and how rules override each other is enough to make a prototype look like a product.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated CSS Roadmap",
+        "url": "https://roadmap.sh/css"
+      },
+      {
+        "type": "article",
+        "title": "Web.dev by Google — Learn CSS",
+        "url": "https://web.dev/learn/css/"
+      },
+      {
+        "type": "video",
+        "title": "CSS Tutorial – Full Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=OXGznpKZ_sA&t=25s"
+      }
+    ]
+  },
+  "cursor": {
+    "title": "Cursor",
+    "desc": "A code editor built around AI, with completion, chat and multi-file edits in the place you already type. Familiar if you come from VS Code.",
+    "links": [
+      {
+        "type": "official",
+        "title": "Cursor Docs",
+        "url": "https://cursor.com/docs"
+      },
+      {
+        "type": "article",
+        "title": "Claude Code vs Cursor: Which AI Coding Tool To Choose in 2026?",
+        "url": "https://roadmap.sh/claude-code/vs-cursor"
+      },
+      {
+        "type": "video",
+        "title": "Cursor AI Tutorial for Beginners",
+        "url": "https://www.youtube.com/watch?v=3289vhOUdKA"
+      },
+      {
+        "type": "video",
+        "title": "Cursor Tutorial for Beginners (AI Code Editor)",
+        "url": "https://www.youtube.com/watch?v=ocMOZpuAMw4"
+      }
+    ]
+  },
+  "data-engineering-skills": {
+    "title": "Data Engineering",
+    "desc": "Getting the right data to the right place, on time and in good shape. Most AI projects that stall do so here, long before the model matters.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Visit the Dedicated Data Engineer Roadmap",
+        "url": "https://roadmap.sh/data-engineer"
+      },
+      {
+        "type": "article",
+        "title": "What is data engineering?",
+        "url": "https://www.ibm.com/think/topics/data-engineering"
+      },
+      {
+        "type": "video",
+        "title": "Data Engineering Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=PHsC_t0j1dU"
+      }
+    ]
+  },
+  "data-modeling": {
+    "title": "Data Modeling",
+    "desc": "Deciding how information is shaped and connected before you store it. A good model makes the common questions easy to ask and bad data hard to save.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is Data Modeling? | IBM",
+        "url": "https://www.ibm.com/think/topics/data-modeling"
+      },
+      {
+        "type": "video",
+        "title": "What is Data Modelling? Beginner's Guide to Data Models and Data Modelling",
+        "url": "https://www.youtube.com/watch?v=CUR6rKrIEGc"
+      }
+    ]
+  },
+  "data-pipelines": {
+    "title": "Data Pipelines",
+    "desc": "Automated steps that collect data, clean it and deliver it somewhere useful. The good ones can be re-run safely and tell you loudly when they fail.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is a Data Pipeline? - IBM",
+        "url": "https://www.ibm.com/topics/data-pipeline"
+      },
+      {
+        "type": "video",
+        "title": "What are Data Pipelines?",
+        "url": "https://www.youtube.com/watch?v=oKixNpz6jNo"
+      },
+      {
+        "type": "video",
+        "title": "Build a Data Engineering Pipeline using Python and Airflow",
+        "url": "https://www.youtube.com/playlist?list=https://www.youtube.com/playlist?list=PLf0swTFhTI8pRV9DDzae2o1m-cqe5PtJ2-cqe5PtJ2"
+      },
+      {
+        "type": "video",
+        "title": "Building Data Pipelines with Apache Kafka and Confluent",
+        "url": "https://www.youtube.com/playlist?list=PLa7VYi0yPIH1MculjFWJxs-aENPxRHHOS"
+      }
+    ]
+  },
+  "data-privacy--compliance": {
+    "title": "Data Privacy & Compliance",
+    "desc": "Rules such as GDPR, HIPAA or Quebec's Law 25 decide what you may collect, where it may live and how long you may keep it. Ask before you copy a single row.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Security, Compliance, and Data for Forward Deployed Engineers",
+        "url": "https://www.theforwarddeployed.io/production/security-compliance"
+      },
+      {
+        "type": "article",
+        "title": "Understanding Data Privacy Compliance",
+        "url": "https://www.salesforce.com/platform/data-privacy-compliance/what-is-data-privacy-compliance/"
+      },
+      {
+        "type": "video",
+        "title": "Data Security: Protect your critical data (or else)",
+        "url": "https://www.youtube.com/watch?v=N8xEgSe5RwE"
+      }
+    ]
+  },
+  "data-warehouses": {
+    "title": "Data Warehouses",
+    "desc": "Databases built for big analytical questions over history, such as Snowflake, BigQuery and Redshift. This is often where a customer's real numbers live.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is a Data Warehouse?",
+        "url": "https://www.oracle.com/database/what-is-a-data-warehouse/"
+      },
+      {
+        "type": "video",
+        "title": "What is a Data Warehouse?",
+        "url": "https://www.youtube.com/watch?v=k4tK2ttdSDg"
+      },
+      {
+        "type": "video",
+        "title": "Database vs Data Warehouse vs Data Lake | What is the Difference?",
+        "url": "https://www.youtube.com/watch?v=-bSkREem8dM"
+      }
+    ]
+  },
+  "day-2-operations": {
+    "title": "Day 2 Operations",
+    "desc": "Life after launch. Someone has to answer alerts, apply updates and explain odd results, so plan the handover before the go-live party.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What are Day-2 Operations?",
+        "url": "https://www.cloudthinker.io/what-is-day-2-operations"
+      },
+      {
+        "type": "article",
+        "title": "Day 2 Operations: A Practical Guide for Managing Post-Deployment Complexity",
+        "url": "https://www.cycloid.io/blog/day-2-operations-a-practical-guide-for-managing-post-deployment-complexity/"
+      }
+    ]
+  },
+  "debugging-agent-logic": {
+    "title": "Debugging Agent Logic",
+    "desc": "When an agent goes wrong, read the trace: what it saw, which tool it chose and what came back. The bug is usually in the context, not in the model.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is Agent Debugging?",
+        "url": "https://arize.com/glossary/debugging-agents/"
+      },
+      {
+        "type": "article",
+        "title": "AI Agent Debugging",
+        "url": "https://nhimg.org/glossary/ai-agent-debugging/"
+      },
+      {
+        "type": "video",
+        "title": "How to Debug, Evaluate, and Ship Reliable AI Agents with LangSmith",
+        "url": "https://www.youtube.com/watch?v=oSjAbx67f0k"
+      }
+    ]
+  },
+  "delta": {
+    "title": "The Delta",
+    "desc": "Delta was Palantir's nickname for its forward deployed engineers. It also names the job itself: closing the gap between the standard product and the thing this customer needs on Monday morning.",
+    "links": [
+      {
+        "type": "article",
+        "title": "A Comprehensive Analysis of Palantir’s Forward Deployed Engineering Model",
+        "url": "https://medium.com/activated-thinker/a-comprehensive-analysis-of-palantirs-forward-deployed-engineering-model-4502a036b5e4"
+      },
+      {
+        "type": "article",
+        "title": "How Palantir Invented the Forward Deployed Engineer Model and Why AI Startups Are Adopting It",
+        "url": "https://fde.academy/blog/how-palantir-invented-the-forward-deployed-engineer-model"
+      }
+    ]
+  },
+  "devops-skills": {
+    "title": "DevOps Skills",
+    "desc": "The habits that make shipping boring: automated tests, repeatable deploys, quick rollbacks and shared responsibility for what runs in production.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is DevOps? A Guide to the Basics",
+        "url": "https://www.coursera.org/articles/what-is-devops"
+      },
+      {
+        "type": "video",
+        "title": "DevOps In 5 Minutes",
+        "url": "https://www.youtube.com/watch?v=Xrgk023l4lI"
+      },
+      {
+        "type": "video",
+        "title": "DevOps Engineering Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=j5Zsa_eOXeY"
+      }
+    ]
+  },
+  "devsecops": {
+    "title": "DevSecOps",
+    "desc": "Security checks built into the delivery pipeline, so a vulnerable package or leaked key is caught in review and not by an attacker.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated DevSecOps Roadmap",
+        "url": "https://roadmap.sh/devsecops"
+      },
+      {
+        "type": "article",
+        "title": "What is DevSecOps? - Red Hat",
+        "url": "https://www.redhat.com/en/topics/devops/what-is-devsecops"
+      },
+      {
+        "type": "article",
+        "title": "What is DevSecOps? - AWS",
+        "url": "https://aws.amazon.com/what-is/devsecops/"
+      },
+      {
+        "type": "video",
+        "title": "DevSecOps Course for Beginners – API Security",
+        "url": "https://www.youtube.com/watch?v=JfiWi8RjN-8"
+      }
+    ]
+  },
+  "discovery--scoping": {
+    "title": "Discovery & Scoping",
+    "desc": "Working out which problem is worth solving, for whom, and how you will know it worked. An hour here can save a month of building the wrong thing.",
+    "links": [
+      {
+        "type": "article",
+        "title": "AI Techniques (Production): Use Case Discovery & System Scoping",
+        "url": "https://academy.openai.com/public/clubs/builders-etkn1/videos/ai-techniques-production-use-case-discovery-and-system-scoping-2025-12-11"
+      }
+    ]
+  },
+  "docker": {
+    "title": "Docker",
+    "desc": "The usual tool for building and running containers. A good Dockerfile is small, builds quickly thanks to caching and does not run as root.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Docker Roadmap",
+        "url": "https://roadmap.sh/docker"
+      },
+      {
+        "type": "official",
+        "title": "Docker Docs",
+        "url": "https://docs.docker.com/"
+      },
+      {
+        "type": "video",
+        "title": "Docker Crash Course for Absolute Beginners",
+        "url": "https://www.youtube.com/watch?v=pg19Z8LL06w"
+      }
+    ]
+  },
+  "dsa--system-design": {
+    "title": "Data Structures & Algorithms",
+    "desc": "Choosing the right structure is often the whole fix: a set instead of a list can turn hours into seconds. System design is the same thinking, applied to services instead of variables.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is System Design?",
+        "url": "https://algomaster.io/learn/system-design/what-is-system-design"
+      },
+      {
+        "type": "article",
+        "title": "Data Structures and Algorithms (DSA) Tutorial",
+        "url": "https://www.tutorialspoint.com/data_structures_algorithms/index.htm"
+      },
+      {
+        "type": "video",
+        "title": "What Are Data Structures?",
+        "url": "https://www.youtube.com/watch?v=bum_19loj9A"
+      },
+      {
+        "type": "video",
+        "title": "Learn Data Structures and Algorithms Visually – Crash Course",
+        "url": "https://www.youtube.com/watch?v=RpLnQnurpLY"
+      }
+    ]
+  },
+  "embedded-engineering": {
+    "title": "Embedded Engineering",
+    "desc": "You sit with the customer's team, in their channels and their stand-ups. Being close is what lets you notice the workaround nobody thought to mention.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is Forward Deployment Engineering?",
+        "url": "https://optywise.com/forward-deployment-engineering"
+      },
+      {
+        "type": "article",
+        "title": "Forward Deployed AI Engineers: What They Are and When You Need One",
+        "url": "https://www.futureproofing.dev/resources/ai-native-team/forward-deployed-ai-engineers"
+      }
+    ]
+  },
+  "enterprise-workflow": {
+    "title": "Enterprise Workflow",
+    "desc": "How work really moves through a large organisation: approvals, handoffs, spreadsheets and exceptions. Software that ignores this gets ignored back.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is enterprise workflow management?",
+        "url": "https://www.manageengine.com/appcreator/enterprise-workflow-management.html"
+      },
+      {
+        "type": "article",
+        "title": "What Is Workflow Automation? A Guide for Enterprise",
+        "url": "https://www.elementum.ai/blog/workflow-automation-enterprise-guide"
+      }
+    ]
+  },
+  "executive-reporting": {
+    "title": "Executive Reporting",
+    "desc": "Lead with the outcome, the risk and the decision you need. If they read only the first line, it should still be the right line.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is Executive Reporting? (Definition and Best Practices)",
+        "url": "https://www.indeed.com/career-advice/career-development/executive-reporting"
+      },
+      {
+        "type": "article",
+        "title": "Executive reporting: how to create better reports (+ free example)",
+        "url": "https://planyway.com/blog/executive-reporting"
+      }
+    ]
+  },
+  "fde-tiers": {
+    "title": "FDE Tiers",
+    "desc": "The title covers different jobs. AI labs want deep model skills, enterprise vendors want integration and patience with process, and startups want someone who does everything. Pick your target before you study.",
+    "links": [
+      {
+        "type": "article",
+        "title": "How AI Labs Are Solving The Last Mile Problem",
+        "url": "https://www.forbes.com/sites/gelilabekele/2026/09/04/ai-deployment-and-the-forward-deployed-engineering-model/"
+      },
+      {
+        "type": "article",
+        "title": "Forward Deployed roles: the emerging job family",
+        "url": "https://forwarddeployedcreative.com/forward-deployed-roles/"
+      },
+      {
+        "type": "article",
+        "title": "AI Engineers, Applied Scientists, Forward Deployed Engineers: Let's Unpack.",
+        "url": "https://towardsdatascience.com/ai-engineers-applied-scientists-forward-deployed-engineers-lets-unpack/"
+      }
+    ]
+  },
+  "from-x-to-fde": {
+    "title": "From X to FDE",
+    "desc": "Engineers, consultants and product managers all make this move. Each arrives strong in one area and thin in another, so the smart plan is to train the part your last job never asked for.",
+    "links": [
+      {
+        "type": "article",
+        "title": "How to Become a Forward Deployed Engineer:",
+        "url": "https://fde.academy/blog/how-to-become-a-forward-deployed-engineer"
+      },
+      {
+        "type": "article",
+        "title": "How to Transition from a Developer or Architect to AI FDE roles",
+        "url": "https://newsletter.bigtechcareers.com/p/how-to-transition-from-a-developer"
+      },
+      {
+        "type": "article",
+        "title": "The Definitive Guide to Forward Deployed Engineer Interviews in 2026",
+        "url": "https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026"
+      }
+    ]
+  },
+  "frontend-skills": {
+    "title": "Frontend",
+    "desc": "The part of your work the customer judges. You do not need to be a designer, but you should be able to build a clean interface that someone understands without training.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is Front-End Development?",
+        "url": "https://www.coursera.org/articles/what-is-front-end-development"
+      },
+      {
+        "type": "video",
+        "title": "Introduction to Front End Development",
+        "url": "https://www.simplilearn.com/front-end-developer-free-course-skillup"
+      },
+      {
+        "type": "video",
+        "title": "Front End Developer Learning Path",
+        "url": "https://www.youtube.com/playlist?list=PLWKjhJtqVAbmMuZ3saqRIBimAKIMYkt0E"
+      }
+    ]
+  },
+  "gcp": {
+    "title": "GCP",
+    "desc": "Google's cloud, known for data and machine learning tools. BigQuery is often the reason a team chose it.",
+    "links": [
+      {
+        "type": "official",
+        "title": "Google Cloud Documentation",
+        "url": "https://docs.cloud.google.com/docs"
+      },
+      {
+        "type": "article",
+        "title": "What is Google Cloud Platform?",
+        "url": "https://www.huntress.com/cybersecurity-101/topic/what-is-google-cloud-platform"
+      }
+    ]
+  },
+  "gemini": {
+    "title": "Gemini",
+    "desc": "Google's family of models that take text, images, audio and video. A natural candidate when the customer already lives in Google Cloud or Workspace.",
+    "links": [
+      {
+        "type": "official",
+        "title": "Google's Gemini Docs",
+        "url": "https://workspace.google.com/solutions/ai/"
+      },
+      {
+        "type": "article",
+        "title": "What is Google Gemini?",
+        "url": "https://zapier.com/blog/google-gemini/"
+      },
+      {
+        "type": "article",
+        "title": "How To Master Google Gemini in 2026 (Free Course)",
+        "url": "https://www.youtube.com/watch?v=-_FizlRlfYs"
+      }
+    ]
+  },
+  "git--github": {
+    "title": "Git & GitHub",
+    "desc": "How teams change code without losing work. At a client you follow their branch rules, their review habits and their release process, so be comfortable with all of it.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Git and GitHub Roadmap",
+        "url": "https://roadmap.sh/git-github"
+      },
+      {
+        "type": "official",
+        "title": "Getting Started - Installing Git",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-Installing-Git"
+      },
+      {
+        "type": "article",
+        "title": "What is version control?",
+        "url": "https://www.atlassian.com/git/tutorials/what-is-version-control"
+      }
+    ]
+  },
+  "go": {
+    "title": "Go",
+    "desc": "A small, fast, compiled language with concurrency built in. You meet it in cloud infrastructure, command-line tools and network services that ship as one binary.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Go Roadmap",
+        "url": "https://roadmap.sh/golang"
+      },
+      {
+        "type": "official",
+        "title": "Go Documentation",
+        "url": "https://go.dev/doc/"
+      },
+      {
+        "type": "official",
+        "title": "Get Started with Go",
+        "url": "https://go.dev/doc/tutorial/getting-started"
+      },
+      {
+        "type": "video",
+        "title": "Learn GO Fast: Full Tutorial",
+        "url": "https://www.youtube.com/watch?v=8uiZC0l4Ajw"
+      }
+    ]
+  },
+  "graphql": {
+    "title": "GraphQL",
+    "desc": "Clients ask for exactly the fields they want in a single query. Handy when many screens need different slices of the same data, at the price of more care around caching and limits.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated GraphQL Roadmap",
+        "url": "https://roadmap.sh/graphql"
+      },
+      {
+        "type": "official",
+        "title": "Introduction to GraphQL",
+        "url": "https://graphql.org/learn/"
+      },
+      {
+        "type": "official",
+        "title": "Getting started with GraphQL",
+        "url": "https://graphql.org/"
+      },
+      {
+        "type": "video",
+        "title": "GraphQL Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=5199E50O7SI"
+      }
+    ]
+  },
+  "html": {
+    "title": "HTML",
+    "desc": "The structure of a page. Using the right element for each job gives you accessibility, keyboard support and sensible defaults for free.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated HTML Roadmap",
+        "url": "https://roadmap.sh/html"
+      },
+      {
+        "type": "article",
+        "title": "HTML MDN Docs",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+      },
+      {
+        "type": "article",
+        "title": "What is HTML – Definition and Meaning of Hypertext Markup Language",
+        "url": "https://www.freecodecamp.org/news/what-is-html-definition-and-meaning/"
+      },
+      {
+        "type": "video",
+        "title": "HTML Tutorial for Beginners: HTML Crash Course",
+        "url": "https://www.youtube.com/watch?v=qz0aGYrrlhU"
+      }
+    ]
+  },
+  "inference-optimization": {
+    "title": "Inference Optimization",
+    "desc": "Making model calls cheaper and quicker. Caching shared context, using a smaller model for easy steps and keeping outputs short usually beat anything exotic.",
+    "links": [
+      {
+        "type": "article",
+        "title": "How can I optimize for an inference application?",
+        "url": "https://cloud.google.com/discover/inference-optimization?hl=en"
+      },
+      {
+        "type": "article",
+        "title": "Inference optimization techniques and solutions",
+        "url": "https://nebius.com/blog/posts/inference-optimization-techniques-solutions"
+      },
+      {
+        "type": "video",
+        "title": "Mastering LLM Inference Optimization From Theory to Cost Effective Deployment:",
+        "url": "https://www.youtube.com/watch?v=9tvJ_GYJA-o"
+      },
+      {
+        "type": "video",
+        "title": "Inference Engines explained in 10min..",
+        "url": "https://www.youtube.com/watch?v=_xM8scs4_x4&t=54s"
+      }
+    ]
+  },
+  "integration-engineering": {
+    "title": "Integration Engineering",
+    "desc": "Making systems cooperate that were never meant to meet. Expect odd formats, missing docs and rate limits, and design for failure from the start.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Software Integration: Examples and Why It’s Important",
+        "url": "https://www.coursera.org/articles/software-integration"
+      },
+      {
+        "type": "article",
+        "title": "What Is An Integration Engineer?",
+        "url": "https://latamcent.com/glossary/integration-engineer/"
+      }
+    ]
+  },
+  "introduction": {
+    "title": "Introduction",
+    "desc": "A Forward Deployed Engineer ships software from inside the customer's world. You learn how their business runs, build against their real data and systems, and stay until people rely on what you built.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Forward deployed engineer is AI’s hottest job",
+        "url": "https://thenewstack.io/forward-deployed-engineer-fde-openai-google/"
+      },
+      {
+        "type": "article",
+        "title": "Forward-deployed engineer: The complete guide",
+        "url": "https://www.rocketlane.com/blogs/forward-deployed-engineer"
+      },
+      {
+        "type": "video",
+        "title": "How to Become a Forward Deployed Engineer in 2026",
+        "url": "https://www.youtube.com/watch?v=vLlIBT0HSSc"
+      },
+      {
+        "type": "video",
+        "title": "Forward Deployed Engineer Full Course",
+        "url": "https://www.youtube.com/playlist?list=PLWSlr9idVBc0"
+      }
+    ]
+  },
+  "java--scala": {
+    "title": "Java / Scala",
+    "desc": "Big companies run on the JVM. Even if you never start a Java project, you will integrate with one, and Scala shows up wherever there is serious Spark work.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Java Developer Roadmap",
+        "url": "https://roadmap.sh/java"
+      },
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Scala Developer Roadmap",
+        "url": "https://roadmap.sh/scala"
+      },
+      {
+        "type": "video",
+        "title": "Java Basics – Crash Course",
+        "url": "https://www.youtube.com/watch?v=GdzRzWymT4c"
+      },
+      {
+        "type": "video",
+        "title": "Scala Crash Course by a Scala Veteran (with some JavaScript flavor)",
+        "url": "https://www.youtube.com/watch?v=-xRfJcwhy7A"
+      }
+    ]
+  },
+  "javascript--typescript": {
+    "title": "JavaScript / TypeScript",
+    "desc": "JavaScript runs every browser and a lot of servers. TypeScript adds types, which pays off most in the situation FDEs are always in: a large codebase someone else wrote.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated JavaScript Roadmap",
+        "url": "https://roadmap.sh/javascript"
+      },
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated TypeScript Roadmap",
+        "url": "https://roadmap.sh/typescript"
+      },
+      {
+        "type": "official",
+        "title": "Overview of TypeScript",
+        "url": "https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html"
+      },
+      {
+        "type": "official",
+        "title": "JavaScript Docs",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+      },
+      {
+        "type": "video",
+        "title": "JavaScript Crash Course - Tutorial for Complete Beginners",
+        "url": "https://www.youtube.com/watch?v=XIOLqoPHCJ4"
+      },
+      {
+        "type": "video",
+        "title": "Learn TypeScript – Crash Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=ZvZ7gvcmPmI"
+      }
+    ]
+  },
+  "javascript": {
+    "title": "JavaScript",
+    "desc": "What makes a page respond: events, state, requests to a server. Learn the language itself before leaning on a framework.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated JavaScript Roadmap",
+        "url": "https://roadmap.sh/javascript"
+      },
+      {
+        "type": "course",
+        "title": "JavaScript Essentials 1",
+        "url": "https://www.netacad.com/courses/javascript-essentials-1?courseLang=en-US"
+      },
+      {
+        "type": "official",
+        "title": "JavaScript MDN Docs",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+      },
+      {
+        "type": "video",
+        "title": "JavaScript Tutorial Full Course - Beginner to Pro",
+        "url": "https://www.youtube.com/watch?v=EerdGm-ehJQ"
+      }
+    ]
+  },
+  "kubernetes": {
+    "title": "Kubernetes",
+    "desc": "Runs containers across many machines and restarts what falls over. Learn to read what it tells you about a failing pod before you learn to design a cluster.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Kubernetes Roadmap",
+        "url": "https://roadmap.sh/kubernetes"
+      },
+      {
+        "type": "official",
+        "title": "Kubernetes Docs",
+        "url": "https://kubernetes.io/docs/home/"
+      },
+      {
+        "type": "article",
+        "title": "Introduction of Kubernetes",
+        "url": "https://www.digitalocean.com/community/tutorials/an-introduction-to-kubernetes"
+      },
+      {
+        "type": "video",
+        "title": "Kubernetes Tutorial for Beginners",
+        "url": "https://www.youtube.com/watch?v=X48VuDVv0do"
+      }
+    ]
+  },
+  "last-mile-integration": {
+    "title": "Last-Mile Integration",
+    "desc": "The final stretch between a working demo and a tool people use inside their own systems. It looks small on the plan and decides whether the project succeeds.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What a forward deployed engineer does, and how to tell if you are ready",
+        "url": "https://www.extendfuture.com/blog/forward-deployed-engineer/"
+      },
+      {
+        "type": "article",
+        "title": "The Last Mile of AI: Why Forward Deployed Engineers Are Becoming the Most Critical Role in Enterprise AI Delivery",
+        "url": "https://www.linkedin.com/pulse/last-mile-ai-why-forward-deployed-engineers-becoming-gottumukkala-7a79c/"
+      }
+    ]
+  },
+  "learn-a-language": {
+    "title": "Learn a Programming Language",
+    "desc": "Get properly fluent in one language before collecting others. Fluent means you can read strangers' code, debug it under pressure and write a small tool without looking up the basics.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Best Programming Languages to Learn for an FDE Role",
+        "url": "https://fde.academy/blog/best-programming-languages-to-learn-for-an-fde-role"
+      },
+      {
+        "type": "article",
+        "title": "The Forward Deployed Engineer Tech Stack: Tools, Languages, and Frameworks",
+        "url": "https://fde.academy/blog/forward-deployed-engineer-tech-stack"
+      },
+      {
+        "type": "article",
+        "title": "The Exact Tools, Languages and Frameworks Forward Deployed Engineers Rely On",
+        "url": "https://www.scaler.com/topics/forward-deployed-engineer-tools-frameworks-language/"
+      }
+    ]
+  },
+  "linux-skills": {
+    "title": "Linux",
+    "desc": "Client servers rarely come with a friendly interface. Being quick in a terminal is how you read logs, find what is eating the disk and prove a service is healthy.",
+    "links": [
+      {
+        "type": "course",
+        "title": "Linux for Noobs",
+        "url": "https://labex.io/courses/linux-for-noobs"
+      },
+      {
+        "type": "article",
+        "title": "Practice Linux Fundamentals",
+        "url": "https://labex.io/linuxjourney"
+      },
+      {
+        "type": "video",
+        "title": "Linux Fundamentals",
+        "url": "https://www.youtube.com/watch?v=kPylihJRG70"
+      },
+      {
+        "type": "video",
+        "title": "Bash Scripting Tutorial for Beginners",
+        "url": "https://www.youtube.com/watch?v=tK9Oc6AEnR4"
+      }
+    ]
+  },
+  "llm-fundamentals": {
+    "title": "LLM Fundamentals",
+    "desc": "Models predict text one token at a time, inside a limited context window. Knowing that explains their cost, their speed, and why they can sound sure and be wrong.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is a large language model (LLM)?",
+        "url": "https://www.cloudflare.com/en-gb/learning/ai/what-is-large-language-model/"
+      },
+      {
+        "type": "article",
+        "title": "New to LLMs? Start Here",
+        "url": "https://towardsdatascience.com/new-to-llms-start-here/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration"
+      },
+      {
+        "type": "video",
+        "title": "How Large Language Models Work",
+        "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ"
+      }
+    ]
+  },
+  "managed-ml-services": {
+    "title": "Managed ML Services",
+    "desc": "Hosted platforms such as Bedrock, Vertex AI and Azure's AI services. They keep model calls inside the customer's own cloud account, which can settle a security review.",
+    "links": []
+  },
+  "mcp": {
+    "title": "MCP",
+    "desc": "The Model Context Protocol is a shared way to plug tools and data into AI apps. Build a server once and any compatible client can use it.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is the Model Context Protocol (MCP)?",
+        "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+      },
+      {
+        "type": "article",
+        "title": "MCP Explained: How Modern AI Agents Connect to the Real World",
+        "url": "https://towardsdatascience.com/mcp-explained-how-modern-ai-agents-connect-to-the-real-world/"
+      },
+      {
+        "type": "video",
+        "title": "What is MCP? Integrate AI Agents with Databases & APIs",
+        "url": "https://www.youtube.com/watch?v=eur8dUO9mvE"
+      },
+      {
+        "type": "video",
+        "title": "How Model Context Protocol (MCP) actually works",
+        "url": "https://www.youtube.com/watch?v=cGuyrANVi4A"
+      }
+    ]
+  },
+  "memory--state": {
+    "title": "Memory & State Management",
+    "desc": "What an agent carries from one step or one session to the next. Decide what is worth keeping, where it lives and when it should be forgotten.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Agentic Memory for LLM Agents",
+        "url": "https://arxiv.org/abs/2502.12110"
+      },
+      {
+        "type": "article",
+        "title": "Memory Management in AI Agents",
+        "url": "https://python.langchain.com/docs/how_to/chatbots_memory/"
+      },
+      {
+        "type": "article",
+        "title": "Storing and Retrieving Knowledge for Agents",
+        "url": "https://www.pinecone.io/learn/langchain-retrieval-augmentation/"
+      },
+      {
+        "type": "video",
+        "title": "Building Brain-Like Memory for AI Agents",
+        "url": "https://www.youtube.com/watch?v=VKPngyO0iKg"
+      }
+    ]
+  },
+  "mlops": {
+    "title": "MLOps",
+    "desc": "Keeping models healthy after launch: tracking versions, watching quality drift, and being able to retrain or roll back without drama.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is MLOps?",
+        "url": "https://aws.amazon.com/what-is/mlops/"
+      },
+      {
+        "type": "article",
+        "title": "Machine Learning Operations (MLOps) For Beginners",
+        "url": "https://towardsdatascience.com/machine-learning-operations-mlops-for-beginners-a5686bfe02b2/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration"
+      },
+      {
+        "type": "article",
+        "title": "MLOps: What It Is, Why It Matters, and How to Implement It",
+        "url": "https://web.archive.org/web/20251126053103/https://neptune.ai/blog/mlops"
+      },
+      {
+        "type": "video",
+        "title": "MLOps Course – Build Machine Learning Production Grade Projects",
+        "url": "https://www.youtube.com/watch?v=-dJPoLm_gtE"
+      }
+    ]
+  },
+  "multi-agents": {
+    "title": "Multi-Agents",
+    "desc": "Several specialised agents sharing the work. Useful when tasks are truly independent, but each handoff costs tokens and can lose information.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is a multi-agent system?",
+        "url": "https://www.ibm.com/think/topics/multiagent-system"
+      },
+      {
+        "type": "article",
+        "title": "Multi-Agent Systems",
+        "url": "https://huggingface.co/learn/agents-course/en/unit2/smolagents/multi_agent_systems"
+      },
+      {
+        "type": "article",
+        "title": "Agentic AI 103: Building Multi-Agent Teams",
+        "url": "https://towardsdatascience.com/agentic-ai-103-building-multi-agent-teams/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration"
+      },
+      {
+        "type": "article",
+        "title": "Multi Agent Systems Explained: How AI Agents & LLMs Work Together",
+        "url": "https://www.youtube.com/watch?v=sWH0T4Zez6I"
+      }
+    ]
+  },
+  "nodejs": {
+    "title": "Node.js",
+    "desc": "JavaScript outside the browser. Strong at juggling many slow network calls at once, which describes most webhook handlers and integration services.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Node.js Developer Roadmap",
+        "url": "https://roadmap.sh/nodejs"
+      },
+      {
+        "type": "official",
+        "title": "Node.js - Getting Started",
+        "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs"
+      },
+      {
+        "type": "article",
+        "title": "Node.js Introduction",
+        "url": "https://www.w3schools.com/nodejs/nodejs_intro.asp"
+      },
+      {
+        "type": "video",
+        "title": "Node.js Crash Course",
+        "url": "https://www.youtube.com/watch?v=32M1al-Y6Ag"
+      }
+    ]
+  },
+  "nosql-dbs": {
+    "title": "NoSQL Databases",
+    "desc": "Document, key-value, wide-column and graph stores each give up some relational comfort for a particular strength. Pick one because of how you will read the data, not because it is new.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated MongoDB Roadmap",
+        "url": "https://roadmap.sh/mongodb"
+      },
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Redis Roadmap",
+        "url": "https://roadmap.sh/redis"
+      },
+      {
+        "type": "article",
+        "title": "Types of NoSQL Databases: How to Choose the Right One",
+        "url": "https://roadmap.sh/backend/types-of-nosql-databases"
+      },
+      {
+        "type": "video",
+        "title": "How do NoSQL Databases work",
+        "url": "https://www.youtube.com/watch?v=0buKQHokLK8"
+      },
+      {
+        "type": "video",
+        "title": "SQL vs NoSQL Explained",
+        "url": "https://www.youtube.com/watch?v=ruz-vK8IesE"
+      }
+    ]
+  },
+  "observability": {
+    "title": "Observability",
+    "desc": "Logs, metrics and traces that let you ask what the system is doing right now. For AI features, record the prompt, the tools used and the answer too.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is LLM observability?",
+        "url": "https://www.ibm.com/think/topics/llm-observability"
+      },
+      {
+        "type": "article",
+        "title": "Top 10 Best LLM Observability Tools",
+        "url": "https://roadmap.sh/ai-engineer/observability-tools"
+      },
+      {
+        "type": "video",
+        "title": "LLM Observability Explained: Why do you need LLM Observability?",
+        "url": "https://www.youtube.com/watch?v=o76xU3RQ47Q"
+      }
+    ]
+  },
+  "openclaw": {
+    "title": "OpenClaw",
+    "desc": "An open-source assistant that runs on your own machine and acts through apps and chat. Powerful, and a good lesson in why an agent's permissions deserve real thought.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated OpenClaw Roadmap",
+        "url": "https://roadmap.sh/openclaw"
+      },
+      {
+        "type": "official",
+        "title": "OpenClaw Docs",
+        "url": "https://docs.openclaw.ai/"
+      },
+      {
+        "type": "article",
+        "title": "How to Install OpenClaw: A Complete Setup Guide",
+        "url": "https://roadmap.sh/openclaw/installation-guide"
+      },
+      {
+        "type": "article",
+        "title": "OpenClaw Security: 12 Best Practices From Our Experts",
+        "url": "https://roadmap.sh/openclaw/security-best-practices"
+      },
+      {
+        "type": "article",
+        "title": "OpenClaw vs. Claude Code: Which AI agent fits your workflow?",
+        "url": "https://roadmap.sh/openclaw/vs-claude-code"
+      },
+      {
+        "type": "video",
+        "title": "OpenClaw Tutorial for Beginners - Crash Course",
+        "url": "https://www.youtube.com/watch?v=u4ydH-QvPeg"
+      }
+    ]
+  },
+  "opencode": {
+    "title": "OpenCode",
+    "desc": "An open-source coding agent for the terminal that works with many model providers. Useful when a customer needs to choose or host the model themselves.",
+    "links": [
+      {
+        "type": "official",
+        "title": "OpenCode Docs",
+        "url": "https://opencode.ai/v2/docs/"
+      },
+      {
+        "type": "article",
+        "title": "https://opencode.school/",
+        "url": "https://opencode.school/"
+      },
+      {
+        "type": "article",
+        "title": "Claude Code vs OpenCode: Which Coding Agent Fits You?",
+        "url": "https://roadmap.sh/claude-code/vs-opencode"
+      },
+      {
+        "type": "video",
+        "title": "OpenCode Tutorial for Beginners: Learn 90% Of OpenCode in Under 25 Minutes",
+        "url": "https://www.youtube.com/watch?v=QzqaZshQcJI&t=91s"
+      }
+    ]
+  },
+  "postgresql": {
+    "title": "PostgreSQL",
+    "desc": "A dependable open-source relational database that also handles JSON, full-text search and, through extensions, vectors. A sensible default when nobody has a strong opinion.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated PostgreSQL DBA Roadmap",
+        "url": "https://roadmap.sh/postgresql-dba"
+      },
+      {
+        "type": "official",
+        "title": "PostgreSQL Documentation",
+        "url": "https://www.postgresql.org/docs/"
+      },
+      {
+        "type": "article",
+        "title": "Introduction to PostgreSQL",
+        "url": "https://www.w3schools.com/postgresql/postgresql_intro.php"
+      },
+      {
+        "type": "video",
+        "title": "Learn PostgreSQL Tutorial - Full Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=qw--VYLpxG4"
+      }
+    ]
+  },
+  "presenting-options": {
+    "title": "Presenting Options",
+    "desc": "Bring two or three real choices with their costs and risks, and say which one you would pick. A single option feels like a demand, and ten feel like homework.",
+    "links": []
+  },
+  "product-feedback-loop": {
+    "title": "Product Feedback Loop",
+    "desc": "What you learn in the field should reach the product team. The third customer to need the same workaround is telling you what to build.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated AI Product Builder Roadmap",
+        "url": "https://roadmap.sh/ai-product-builder"
+      },
+      {
+        "type": "article",
+        "title": "What is a product feedback loop (and how do I implement it)?",
+        "url": "https://launchdarkly.com/blog/product-feedback-loop/"
+      },
+      {
+        "type": "article",
+        "title": "Product Feedback Loop: Definition, 5 Steps, Types & Examples (2026)",
+        "url": "https://formbricks.com/blog/product-feedback-loop"
+      }
+    ]
+  },
+  "productized-consulting": {
+    "title": "Productized Consulting",
+    "desc": "Turning what worked for one customer into something repeatable for the next, so each engagement leaves behind reusable software as well as an invoice.",
+    "links": [
+      {
+        "type": "article",
+        "title": "How to productize consulting services: A strategic guide",
+        "url": "https://www.naviu.tech/blog/how-to-productize-consulting-services"
+      },
+      {
+        "type": "article",
+        "title": "Consultant’s Guide to Productization: How To Productize Consulting Services",
+        "url": "https://www.consultingsuccess.com/consultants-guide-to-productization"
+      },
+      {
+        "type": "video",
+        "title": "How To Productize Your Consulting Services",
+        "url": "https://www.youtube.com/watch?v=CltfhWVp9p8"
+      }
+    ]
+  },
+  "prompt-engineering": {
+    "title": "Prompt Engineering",
+    "desc": "Writing instructions a model can follow every time: a clear task, the facts it needs, a few examples and an exact output format. Then testing them on real inputs.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Prompt Engineering Roadmap",
+        "url": "https://roadmap.sh/prompt-engineering"
+      },
+      {
+        "type": "article",
+        "title": "What is prompt engineering?",
+        "url": "https://www.ibm.com/think/topics/prompt-engineering"
+      },
+      {
+        "type": "video",
+        "title": "Prompt Engineering Full Course",
+        "url": "https://www.youtube.com/watch?v=2BpCk4d2Cc0"
+      }
+    ]
+  },
+  "prompt-management": {
+    "title": "Prompt Management",
+    "desc": "Treat prompts like code: versioned, reviewed, tested and easy to roll back. That way you know exactly which wording was live when something broke.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is prompt management? Versioning, collaboration, and deployment for prompts",
+        "url": "https://www.braintrust.dev/articles/what-is-prompt-management"
+      },
+      {
+        "type": "article",
+        "title": "What is Prompt Management?",
+        "url": "https://humanloop.com/blog/prompt-management"
+      },
+      {
+        "type": "video",
+        "title": "Prompt Management 101 - Full Guide for AI Engineers",
+        "url": "https://www.youtube.com/watch?v=Qddc_DNo9qY"
+      }
+    ]
+  },
+  "python": {
+    "title": "Python",
+    "desc": "The default language of AI and data work. You will use it for quick fixes to a messy export, for integrations, for evals and for the services behind them.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Python Developer Roadmap",
+        "url": "https://roadmap.sh/python"
+      },
+      {
+        "type": "article",
+        "title": "Tutorial Series: How to Code in Python",
+        "url": "https://www.digitalocean.com/community/tutorials/how-to-write-your-first-python-3-program"
+      },
+      {
+        "type": "article",
+        "title": "Google's Python Class",
+        "url": "https://developers.google.com/edu/python"
+      },
+      {
+        "type": "video",
+        "title": "Learn Python - Full Course",
+        "url": "https://www.youtube.com/watch?v=4M87qBgpafk"
+      }
+    ]
+  },
+  "rags": {
+    "title": "RAGs",
+    "desc": "Look up the relevant passages first, then ask the model to answer from them. It keeps answers current, lets you cite sources and avoids retraining for every new document.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is Retrieval-Augmented Generation? - Google",
+        "url": "https://cloud.google.com/use-cases/retrieval-augmented-generation"
+      },
+      {
+        "type": "article",
+        "title": "RAG Explained: Understanding Embeddings, Similarity, and Retrieval",
+        "url": "https://towardsdatascience.com/rag-explained-understanding-embeddings-similarity-and-retrieval/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration"
+      },
+      {
+        "type": "video",
+        "title": "What is Retrieval-Augmented Generation? - IBM",
+        "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+      }
+    ]
+  },
+  "react": {
+    "title": "React",
+    "desc": "Interfaces built from components that redraw when their data changes. Popular enough that a client's existing app has a good chance of using it.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated React Developer Roadmap",
+        "url": "https://roadmap.sh/react"
+      },
+      {
+        "type": "official",
+        "title": "React Docs",
+        "url": "https://es.react.dev/index"
+      },
+      {
+        "type": "article",
+        "title": "Introduction to React",
+        "url": "https://www.w3schools.com/react/react_intro.asp"
+      },
+      {
+        "type": "video",
+        "title": "React Tutorial Full Course - Beginner to Pro",
+        "url": "https://www.youtube.com/watch?v=TtPXvEcE11E"
+      }
+    ]
+  },
+  "requirements-gathering": {
+    "title": "Requirements Gathering",
+    "desc": "Listen to what people ask for, then watch what they do. The real requirement is often in the difference.",
+    "links": [
+      {
+        "type": "course",
+        "title": "Requirements Gathering in Business Analysis",
+        "url": "https://www.coursera.org/learn/requirements-gathering-in-business-analysis"
+      },
+      {
+        "type": "article",
+        "title": "Requirements Gathering in Software Engineering",
+        "url": "https://www.jamasoftware.com/requirements-management-guide/requirements-gathering-and-management-processes/what-is-requirements-gathering/"
+      },
+      {
+        "type": "video",
+        "title": "Requirement Gathering Techniques For A Business Analyst",
+        "url": "https://www.youtube.com/watch?v=8EBWxW5Cn1g"
+      }
+    ]
+  },
+  "roi--ai-impact": {
+    "title": "ROI & AI Impact",
+    "desc": "Measure before you start, then compare: hours saved, errors avoided, revenue gained, minus what it costs to run. Honest numbers beat impressive ones.",
+    "links": [
+      {
+        "type": "article",
+        "title": "How to maximize AI ROI in 2026",
+        "url": "https://www.ibm.com/think/insights/ai-roi"
+      },
+      {
+        "type": "article",
+        "title": "What is ROI and How to Calculate Return on Investment",
+        "url": "https://www.esade.edu/beyond/en/what-is-roi-and-how-to-calculate-return-on-investment/"
+      },
+      {
+        "type": "article",
+        "title": "Forward Deployed Engineering: The Complete Guide for Industrial Companies",
+        "url": "https://miragemetrics.com/guides/forward-deployed-engineering"
+      }
+    ]
+  },
+  "roles--responsabilities": {
+    "title": "Roles & Responsibilities",
+    "desc": "The work moves through audit, evals and deployment: find where the pain is, prove a solution on real cases, then get it into daily use. You own all three phases, not just the code.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Forward Deployed Engineer (FDE) : What Is It, Skills and Scope",
+        "url": "https://fde.academy/blog/forward-deployed-engineer"
+      },
+      {
+        "type": "article",
+        "title": "Forward Deployed Engineer: The Complete 2026 Report- Origin, Demand, Roles, Salary & More",
+        "url": "https://www.uplers.com/article/forward-deployed-engineer-guide/"
+      },
+      {
+        "type": "video",
+        "title": "This Is How Forward Deployed Engineering Is Actually Done",
+        "url": "https://www.youtube.com/watch?v=AD-EmZ3v6-g"
+      }
+    ]
+  },
+  "rust": {
+    "title": "Rust",
+    "desc": "Speed close to C with a compiler that rejects whole classes of memory bugs. Expect it in performance-critical parts of data and AI tools more than in client applications.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Rust Roadmap",
+        "url": "https://roadmap.sh/rust"
+      },
+      {
+        "type": "official",
+        "title": "Rust by Example",
+        "url": "https://doc.rust-lang.org/stable/rust-by-example/index.html"
+      },
+      {
+        "type": "opensource",
+        "title": "Rust Book",
+        "url": "https://edu.anarcho-copy.org/Programming%20Languages/Rust/rust-programming-language-steve-klabnik.pdf"
+      },
+      {
+        "type": "video",
+        "title": "Rust Crash Course Tutorial for Beginners",
+        "url": "https://www.youtube.com/playlist?list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs"
+      }
+    ]
+  },
+  "scope-speed-quality": {
+    "title": "Tradeoffs: Scope, Speed, Quality",
+    "desc": "You can rarely have all of it, all at once. Name the trade-off out loud and let the customer choose with open eyes.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Project management triangle: Triple constraint guide",
+        "url": "https://asana.com/resources/project-management-triangle"
+      },
+      {
+        "type": "video",
+        "title": "What is the Iron Triangle? Time, Cost, Quality, Scope?",
+        "url": "https://www.youtube.com/watch?v=JHSHOAfV-uw"
+      }
+    ]
+  },
+  "scoping--sequencing": {
+    "title": "Technical Scoping & Sequencing",
+    "desc": "Cutting a big ambition into pieces that each deliver something, ordered so the riskiest assumption is tested first.",
+    "links": [
+      {
+        "type": "article",
+        "title": "How to effectively scope your software projects",
+        "url": "https://medium.com/free-code-camp/how-to-effectively-scope-your-software-projects-from-planning-to-execution-e96cbcac54b9"
+      },
+      {
+        "type": "article",
+        "title": "The Ultimate Guide to Scoping Consulting Projects: A Step-by-Step Framework",
+        "url": "https://consultingquest.com/insights/scoping-consulting-projects-framework/"
+      },
+      {
+        "type": "article",
+        "title": "Sequence Activities to Improve Project Scheduling",
+        "url": "https://brainsensei.com/glossary/sequence-activities/"
+      }
+    ]
+  },
+  "security": {
+    "title": "Security",
+    "desc": "Protecting systems and data from misuse. Give the least access that works, keep secrets out of code and think about how each feature could be abused.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Cyber Security Expert Roadmap",
+        "url": "https://roadmap.sh/cyber-security"
+      },
+      {
+        "type": "article",
+        "title": "What Is LLM (Large Language Model) Security? | Starter Guide",
+        "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-llm-security"
+      },
+      {
+        "type": "video",
+        "title": "OWASP's Top 10 Ways to Attack LLMs: AI Vulnerabilities Exposed",
+        "url": "https://www.youtube.com/watch?v=gUNXZMcd2jU"
+      }
+    ]
+  },
+  "spark": {
+    "title": "Spark",
+    "desc": "Splits large data jobs across many machines. Worth the complexity when data no longer fits on one, and rarely before that.",
+    "links": [
+      {
+        "type": "official",
+        "title": "ApacheSpark Docs",
+        "url": "https://spark.apache.org/docs/latest/"
+      },
+      {
+        "type": "article",
+        "title": "Spark By Examples",
+        "url": "https://sparkbyexamples.com"
+      },
+      {
+        "type": "video",
+        "title": "PySpark - Zero to Hero | PySpark Tutorial",
+        "url": "https://www.youtube.com/playlist?list=PL2IsFZBGM_IHCl9zhRVC1EXTomkEp_1zm"
+      }
+    ]
+  },
+  "sql": {
+    "title": "SQL",
+    "desc": "The most useful language for earning trust quickly: you can answer a customer's question from their own data while they are still on the call.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated SQL Roadmap",
+        "url": "https://roadmap.sh/sql"
+      },
+      {
+        "type": "course",
+        "title": "Complete Course to Master Practical SQL",
+        "url": "https://roadmap.sh/courses/sql"
+      },
+      {
+        "type": "article",
+        "title": "SQL Tutorial",
+        "url": "https://www.sqltutorial.org/"
+      },
+      {
+        "type": "video",
+        "title": "Learn SQL In 60 Minutes",
+        "url": "https://www.youtube.com/watch?v=p3qvj9hO_Bo"
+      }
+    ]
+  },
+  "stakeholder-management": {
+    "title": "Stakeholder Management",
+    "desc": "Know who decides, who is affected and who can quietly block you. Keep each of them informed at the level of detail they care about.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Stakeholder Management Guide: Definitions, Processes & More",
+        "url": "https://simplystakeholders.com/resources/guides/stakeholder-management/"
+      },
+      {
+        "type": "article",
+        "title": "Your Ultimate Guide to Effective Stakeholder Management",
+        "url": "https://www.boreal-is.com/stakeholder-management-ultimate-guide/"
+      },
+      {
+        "type": "video",
+        "title": "What is Stakeholder Management? Project Management in Under 5",
+        "url": "https://www.youtube.com/watch?v=-tNHplQ_-hw"
+      }
+    ]
+  },
+  "system-of-record": {
+    "title": "System of Record",
+    "desc": "The one place whose answer counts when two systems disagree. Find out which it is for every kind of data before you write anything back.",
+    "links": []
+  },
+  "technical-writing": {
+    "title": "Technical Writing",
+    "desc": "Documentation is how your work survives your departure. Write it for a tired person fixing a problem at night.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Technical Writer Roadmap",
+        "url": "https://roadmap.sh/technical-writer"
+      },
+      {
+        "type": "article",
+        "title": "Google Technical Writing Courses",
+        "url": "https://developers.google.com/tech-writing/overview"
+      },
+      {
+        "type": "article",
+        "title": "What Is Technical Writing? A Comprehensive Guide",
+        "url": "https://www.heretto.com/blog/what-is-technical-writing"
+      },
+      {
+        "type": "video",
+        "title": "Technical Writing Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=vT5pcc30Ffw"
+      }
+    ]
+  },
+  "terraform": {
+    "title": "Terraform",
+    "desc": "Describes infrastructure in files you can review and repeat. Rebuilding an environment for a second customer turns into a command instead of a week.",
+    "links": [
+      {
+        "type": "roadmap",
+        "title": "Visit the Dedicated Terraform Roadmap",
+        "url": "https://roadmap.sh/terraform"
+      },
+      {
+        "type": "official",
+        "title": "Terraform Documentation",
+        "url": "https://developer.hashicorp.com/terraform"
+      },
+      {
+        "type": "article",
+        "title": "Terraform Backend: How it Works and How to Configure it",
+        "url": "https://roadmap.sh/terraform/backend"
+      },
+      {
+        "type": "video",
+        "title": "Complete Terraform Course - From BEGINNER to PRO! (Learn Infrastructure as Code)",
+        "url": "https://www.youtube.com/watch?v=7xngnjfIlK4"
+      }
+    ]
+  },
+  "time-to-value": {
+    "title": "Time-to-Value",
+    "desc": "How long until the customer gets something useful. A small win in week two buys the patience you will need for the hard part in week eight.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What Is TTV: A Complete Guide to Time to Value",
+        "url": "https://amplitude.com/explore/analytics/time-to-value"
+      },
+      {
+        "type": "article",
+        "title": "Time to Value (TTV)",
+        "url": "https://baremetrics.com/academy/time-to-value-ttv"
+      },
+      {
+        "type": "video",
+        "title": "What Is Time to Value (TTV) — And How Do You Measure It?",
+        "url": "https://www.youtube.com/watch?v=Ae5-shAAU-s&t=17s"
+      }
+    ]
+  },
+  "tools--functions": {
+    "title": "Tools & Functions",
+    "desc": "Tools let a model act: query a database, open a ticket, send a message. A precise description and a strict schema do more for reliability than a longer prompt.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What are Tools? - Hugging Face",
+        "url": "https://huggingface.co/learn/agents-course/en/unit1/tools"
+      },
+      {
+        "type": "article",
+        "title": "AI Agents Explained in Simple Terms for Beginners",
+        "url": "https://www.geeky-gadgets.com/ai-agents-explained-for-beginners/"
+      },
+      {
+        "type": "video",
+        "title": "What is Tool Calling? Connecting LLMs to Your Data",
+        "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+      }
+    ]
+  },
+  "uat": {
+    "title": "UAT",
+    "desc": "The customer's own users try the system on their real work before launch. Give them concrete scenarios and make it easy to report what felt wrong.",
+    "links": [
+      {
+        "type": "article",
+        "title": "What is User Acceptance Testing (UAT)?",
+        "url": "https://www.guru99.com/user-acceptance-testing.html"
+      },
+      {
+        "type": "article",
+        "title": "User Acceptance Testing (UAT): Definition, Types & Best Practices",
+        "url": "https://www.splunk.com/en_us/blog/learn/user-acceptance-testing-uat.html"
+      },
+      {
+        "type": "video",
+        "title": "How to plan your UAT",
+        "url": "https://www.youtube.com/watch?v=AU8SV7091-s"
+      }
+    ]
+  },
+  "vector-dbs": {
+    "title": "Vector DBs",
+    "desc": "Stores that find items by meaning instead of exact words. They hold embeddings and return the nearest ones, usually combined with ordinary filters.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Vector Databases",
+        "url": "https://developers.cloudflare.com/vectorize/reference/what-is-a-vector-database/"
+      },
+      {
+        "type": "article",
+        "title": "What are Vector Databases?",
+        "url": "https://www.mongodb.com/resources/basics/databases/vector-databases"
+      },
+      {
+        "type": "video",
+        "title": "What is a Vector Database? Powering Semantic Search & AI Applications",
+        "url": "https://www.youtube.com/watch?v=gl1r1XV0SLw"
+      },
+      {
+        "type": "video",
+        "title": "Production RAG with LangChain & Vector Databases – Full Course",
+        "url": "https://www.youtube.com/watch?v=mHxLXzYjQRE"
+      }
+    ]
+  },
+  "vibe-coding": {
+    "title": "Vibe Coding",
+    "desc": "Describing what you want and letting an AI write most of it. Excellent for prototypes and exploration. Before it reaches a customer, someone has to read it, test it and own it.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Vibe coding tutorial: Build your first app with Claude Code",
+        "url": "https://roadmap.sh/vibe-coding/tutorial"
+      },
+      {
+        "type": "article",
+        "title": "Vibe Coding Best Practices: How To Get Consistent Results",
+        "url": "https://roadmap.sh/vibe-coding/best-practices"
+      },
+      {
+        "type": "article",
+        "title": "The 10 Best Vibe Coding Tools in 2026: Our Choices",
+        "url": "https://roadmap.sh/vibe-coding/best-tools"
+      },
+      {
+        "type": "video",
+        "title": "What Is Vibe Coding? Building Software with Agentic AI",
+        "url": "https://www.youtube.com/watch?v=Y68FF_nUSWE"
+      }
+    ]
+  },
+  "working-with-legacy-systems": {
+    "title": "Working with Legacy Systems",
+    "desc": "Old systems survive because they do something important. Learn what before you touch them, wrap them where you can, and replace them only with a good reason.",
+    "links": [
+      {
+        "type": "article",
+        "title": "Working With Legacy Systems: A Forward Deployed Engineer’s Survival Guide",
+        "url": "https://www.guvi.in/blog/working-with-legacy-systems-fde-guide/"
+      },
+      {
+        "type": "article",
+        "title": "Legacy system modernisation: challenges and common approaches",
+        "url": "https://www.future-processing.com/blog/legacy-system-modernisation/"
+      },
+      {
+        "type": "article",
+        "title": "Legacy Modernization with LLMs",
+        "url": "https://tomassetti.me/legacy-modernization-llms-large-translation-consistency"
+      },
+      {
+        "type": "video",
+        "title": "What Is Legacy Code? How AI Is Modernizing Legacy Systems",
+        "url": "https://www.youtube.com/watch?v=CKC47S92wA4"
+      }
+    ]
+  }
+}

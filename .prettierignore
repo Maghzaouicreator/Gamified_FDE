@@ -1,0 +1,8 @@
+web/py/
+web/app.js
+web/dojo.js
+web/*.json
+web/sprite.svg
+content/topics.json
+assets/
+package-lock.json

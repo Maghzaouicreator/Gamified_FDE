@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FORWARD FDE Campaign</title>
+    <script type="application/json" id="claude-artifacts-manifest">
+      { "permissions": ["notifications", "menu-bar", "shortcuts"] }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dojo.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <svg id="sprite" width="0" height="0" style="position: absolute" aria-hidden="true"><defs></defs></svg>
+
+    <header class="hud" id="hud">
+      <div class="logo">
+        <svg viewBox="0 0 22 22"><use href="#x-plane" /></svg><span>forward</span>
+      </div>
+      <div class="lvb" id="lvb"></div>
+      <div class="xpw">
+        <small><span id="rankName">Recruit</span><span id="xpTxt">0 / 100 XP</span></small>
+        <div class="bar"><i id="xpBar" style="width: 0"></i></div>
+      </div>
+      <div class="chips">
+        <span id="boostChip"></span>
+        <button class="chip gl" id="goalChip" title="Daily goal"></button>
+        <button class="chip fl" id="streakChip" title="Streak"></button>
+        <button class="chip gm" id="gemChip" title="Gems"></button>
+        <button class="chip" id="sndBtn" aria-label="Toggle sound"></button>
+      </div>
+    </header>
+    <div class="combo" id="combo"></div>
+
+    <div class="wrap">
+      <nav class="nav" id="nav">
+        <button data-v="map">
+          <svg class="ic"><use href="#i-map" /></svg>Map
+        </button>
+        <button data-v="dojo">
+          <svg class="ic"><use href="#i-belt" /></svg>Dojo
+        </button>
+        <button data-v="arena">
+          <svg class="ic"><use href="#i-swords" /></svg>Arena
+        </button>
+        <button data-v="quests" class="mob">
+          <svg class="ic"><use href="#i-target" /></svg>Quests
+        </button>
+        <button data-v="league">
+          <svg class="ic"><use href="#i-trophy" /></svg>League
+        </button>
+        <button data-v="shop">
+          <svg class="ic"><use href="#i-cart" /></svg>Shop
+        </button>
+        <button data-v="profile">
+          <svg class="ic"><use href="#i-user" /></svg>Me
+        </button>
+      </nav>
+
+      <main>
+        <section class="view" id="v-map">
+          <div class="map">
+            <div id="deskBox"></div>
+            <div class="mapintro" id="mapIntro"></div>
+            <div id="map"></div>
+          </div>
+        </section>
+
+        <section class="view" id="v-dojo"></section>
+        <section class="view pg" id="v-arena"></section>
+        <section class="view pg" id="v-quests"></section>
+        <section class="view pg" id="v-league"></section>
+        <section class="view pg" id="v-shop"></section>
+        <section class="view pg" id="v-profile"></section>
+      </main>
+      <aside class="side" id="side"></aside>
+    </div>
+
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+    <canvas id="fx"></canvas>
+
+    <script src="app.js"></script>
+    <script src="dojo.js"></script>
+  </body>
+</html>

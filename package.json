@@ -1,0 +1,24 @@
+{
+  "name": "forward-fde",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FORWARD: a gamified way to learn Forward Deployed Engineering, with real code, SQL and terminal practice in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "python3 scripts/serve.py",
+    "build": "python3 scripts/build.py",
+    "check": "python3 scripts/build.py --check",
+    "format": "prettier --write .",
+    "lint": "prettier --check .",
+    "test": "python3 -m unittest discover -s tests && node --test tests/*.test.mjs",
+    "test:e2e": "node --test tests/e2e/*.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}
