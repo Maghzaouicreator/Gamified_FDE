@@ -4481,7 +4481,7 @@ R.term = (r, el, c) => {
       `${closeBtn}<div class="mh" style="--rc:${c.track.color}"><small>${esc(c.track.name)}</small><h2>Cheatsheet</h2></div><div class="cheat">${t.map(([k, v]) => `<div><code>${esc(k)}</code><span>${esc(v)}</span></div>`).join('')}</div>`,
     );
   };
-  c.foot.innerHTML = `<span class="muted grow">${goals.length} objectives. Tick them all to continue.</span><button class="btn w sm" id="skip">Skip for now</button>`;
+  c.foot.innerHTML = `<span class="muted grow">${goals.length === 1 ? '1 objective' : goals.length + ' objectives'}. Tick them all to continue.</span><button class="btn w sm" id="skip">Skip for now</button>`;
   $('#skip', c.foot).onclick = () => c.grade(false, 'Skipped. It comes back at the end of the lesson.');
   if (r.pre) for (const l of r.pre) sim.run(l);
   sim.hist = [];
@@ -4535,7 +4535,7 @@ function startLesson(t, l, mode = 'learn') {
 function startBoss(t) {
   const b = t.boss;
   const before = beltOf(t);
-  const brief = `<div class="djbrief boss">${glyph('d-gong', 'djbig')}<small>${esc(t.name)} · Final incident</small><h2>${esc(b.t)}</h2><div class="client"><b>${esc(b.client)}</b><p>${esc(b.brief)}</p></div><div class="mix"><span class="pill">${ic('clock')} ${Math.round(b.time / 60)} minutes</span><span class="pill">${b.steps.length} objectives</span><span class="pill">${ic('heart')} 5 hearts</span><span class="pill">+${b.xp || 300} XP</span></div><div class="slack" id="djslack"><div class="sm2"><b>${esc(b.who)}</b><span>${esc(b.open)}</span></div></div></div>`;
+  const brief = `<div class="djbrief boss">${glyph('d-gong', 'djbig')}<small>${esc(t.name)} · Final incident</small><h2>${esc(b.t)}</h2><div class="client"><b>${esc(b.client)}</b><p>${esc(b.brief)}</p></div><div class="mix"><span class="pill">${ic('clock')} ${Math.round(b.time / 60)} minutes</span><span class="pill">${b.steps.reduce((n, step) => n + (step.goals ? step.goals.length : 1), 0)} objectives</span><span class="pill">${ic('heart')} 5 hearts</span><span class="pill">+${b.xp || 300} XP</span></div><div class="slack" id="djslack"><div class="sm2"><b>${esc(b.who)}</b><span>${esc(b.open)}</span></div></div></div>`;
   const p = runLesson(
     t,
     { id: t.id + '-boss', t: b.t, reps: b.steps, xp: b.xp || 300 },

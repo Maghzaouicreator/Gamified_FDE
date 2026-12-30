@@ -204,7 +204,7 @@ R.term = (r, el, c) => {
       `${closeBtn}<div class="mh" style="--rc:${c.track.color}"><small>${esc(c.track.name)}</small><h2>Cheatsheet</h2></div><div class="cheat">${t.map(([k, v]) => `<div><code>${esc(k)}</code><span>${esc(v)}</span></div>`).join('')}</div>`,
     );
   };
-  c.foot.innerHTML = `<span class="muted grow">${goals.length} objectives. Tick them all to continue.</span><button class="btn w sm" id="skip">Skip for now</button>`;
+  c.foot.innerHTML = `<span class="muted grow">${goals.length === 1 ? '1 objective' : goals.length + ' objectives'}. Tick them all to continue.</span><button class="btn w sm" id="skip">Skip for now</button>`;
   $('#skip', c.foot).onclick = () => c.grade(false, 'Skipped. It comes back at the end of the lesson.');
   if (r.pre) for (const l of r.pre) sim.run(l);
   sim.hist = [];

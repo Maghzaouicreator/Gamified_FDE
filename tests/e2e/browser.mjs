@@ -33,8 +33,12 @@ export const launch = () =>
   chromium.launch({ executablePath: process.env.CHROME_PATH || undefined, args: ['--no-sandbox'] });
 
 /** Open the app as a returning player. Every outside request is blocked, so the app must be self-contained. */
-export async function openApp(browser, url, { save = {}, viewport = { width: 1280, height: 860 } } = {}) {
-  const context = await browser.newContext({ viewport });
+export async function openApp(
+  browser,
+  url,
+  { save = {}, viewport = { width: 1280, height: 860 }, deviceScaleFactor = 1 } = {},
+) {
+  const context = await browser.newContext({ viewport, deviceScaleFactor });
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(e.stack || String(e)));

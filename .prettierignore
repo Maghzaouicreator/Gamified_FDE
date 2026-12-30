@@ -6,3 +6,6 @@ web/sprite.svg
 content/topics.json
 assets/
 package-lock.json
+video/footage/
+video/out/
+licenses/

@@ -1706,3 +1706,7 @@ kbd {
   padding: 8px 10px;
   margin-bottom: 8px;
 }
+/* the blinking caret already shows focus inside the terminal */
+.tin input:focus-visible {
+  outline: none;
+}
