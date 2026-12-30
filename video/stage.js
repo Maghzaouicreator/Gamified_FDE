@@ -1,5 +1,6 @@
-/* Timeline of the promo. 120 BPM: a beat is 0.5 s and every cut lands on a bar (2 s). */
-const DURATION = 48;
+/* Timeline of the promo, cut to its music: about 118 BPM, with a drop at 16.56 s.
+   Each scene starts on a beat. Inside a scene, t counts seconds from its start. */
+const DURATION = 31.2;
 const FPS = 30;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const mix = (a, b, k) => a + (b - a) * k;
@@ -88,7 +89,7 @@ const scenes = [
     },
   },
   {
-    from: 4,
+    from: 4.32,
     color: '#BFE3FF',
     html: `<div data-plane>${icon('x-plane', 300)}</div><div class="word" style="top:470px;left:0;right:0;text-align:center">forward</div>
       <h1 style="top:660px;font-size:78px"></h1>${icon('x-spark', 90)}${icon('x-spark', 60)}`,
@@ -107,23 +108,23 @@ const scenes = [
       this.sparks = [...el.querySelectorAll(':scope > svg')];
     },
     draw(t) {
-      const k = spring((t - 4.1) / 1.1);
+      const k = spring((t - 0.1) / 1);
       place(this.plane, {
         x: mix(-500, 810, k),
         y: mix(700, 150, k) + Math.sin(t * 3) * 10,
         rotate: mix(25, 0, k) + Math.sin(t * 2) * 3,
       });
-      const w = pop(t, 4.5);
-      place(this.word, { scale: 0.6 + 0.4 * w, opacity: between(t, 4.5, 0.1) });
-      this.line(t, 5.0, 0.1);
+      const w = pop(t, 0.35);
+      place(this.word, { scale: 0.6 + 0.4 * w, opacity: between(t, 0.35, 0.1) });
+      this.line(t, 0.7, 0.07);
       this.sparks.forEach((s, i) => {
-        const p = pop(t, 5 + i * 0.25);
+        const p = pop(t, 0.9 + i * 0.2);
         place(s, { x: i ? 700 : 1140, y: i ? 330 : 170, scale: p * (1 + 0.15 * Math.sin(t * 6 + i * 2)) });
       });
     },
   },
   {
-    from: 8,
+    from: 6.39,
     color: '#FFE08A',
     html: `<h1 style="top:70px"></h1>${appWindow}`,
     setup(el) {
@@ -131,17 +132,17 @@ const scenes = [
       this.win = el.querySelector('.win');
     },
     draw(t) {
-      this.title(t, 8.2, 0.5);
-      place(this.win, enter(t, 8.1));
-      film(this.win, frame('map', between(t, 9, 4.6) * 39.9), [
+      this.title(t, 0.15, 0.45);
+      place(this.win, enter(t, 0.05));
+      film(this.win, frame('map', between(t, 0.6, 1.95) * 39.9), [
         430,
         420,
-        mix(1.35, 1.75, smooth(between(t, 8.5, 5))),
+        mix(1.35, 1.75, smooth(between(t, 0.4, 2.1))),
       ]);
     },
   },
   {
-    from: 14,
+    from: 8.94,
     color: '#A9CBFF',
     html: `<h1 style="top:70px"></h1><h1 style="top:70px"></h1>${appWindow}<div class="pill xp">+15 XP</div>`,
     setup(el) {
@@ -154,33 +155,33 @@ const scenes = [
       this.xp = el.querySelector('.xp');
     },
     draw(t) {
-      this.one(t, 14.2);
-      this.two(t, 18.5);
-      this.a.style.opacity = 1 - between(t, 18.3, 0.15);
-      place(this.win, enter(t, 14.1));
+      this.one(t, 0.15);
+      this.two(t, 2.35, 0.1);
+      this.a.style.opacity = 1 - between(t, 2.15, 0.15);
+      place(this.win, enter(t, 0.05));
       const total = images.code.length;
       const typed = total - 24;
-      const at = t < 18.5 ? between(t, 14.9, 3.2) * (typed - 1) : typed + (t - 18.5) * 14;
+      const at = t < 2.3 ? between(t, 0.5, 1.6) * (typed - 1) : typed + (t - 2.3) * 14;
       film(
         this.win,
         frame('code', at),
         camera(t, [
           [0, 850, 270, 1.95],
-          [18.3, 640, 330, 1.25],
+          [2.15, 640, 330, 1.25],
         ]),
       );
-      const k = pop(t, 19);
+      const k = pop(t, 2.8);
       place(this.xp, {
         x: 1480,
-        y: 330 - 90 * between(t, 19, 2.5),
+        y: 330 - 90 * between(t, 2.8, 1.3),
         scale: k,
         rotate: 6,
-        opacity: between(t, 19, 0.1),
+        opacity: between(t, 2.8, 0.1),
       });
     },
   },
   {
-    from: 22,
+    from: 13,
     color: '#A8EBC4',
     html: `<h1 style="top:70px"></h1><h1 style="top:70px"></h1>${appWindow}`,
     setup(el) {
@@ -191,23 +192,23 @@ const scenes = [
       this.win = el.querySelector('.win');
     },
     draw(t) {
-      this.one(t, 22.2, 0.25);
-      this.two(t, 26, 0.1);
-      this.a.style.opacity = 1 - between(t, 25.8, 0.15);
-      place(this.win, enter(t, 22.1));
-      const at = t < 27.6 ? between(t, 22.6, 5) * 75 : 76 + (t - 27.6) * 14;
+      this.one(t, 0.15, 0.2);
+      this.two(t, 2, 0.08);
+      this.a.style.opacity = 1 - between(t, 1.85, 0.15);
+      place(this.win, enter(t, 0.05));
+      const at = t < 2.4 ? between(t, 0.3, 2.1) * 75 : 76 + (t - 2.4) * 20;
       film(
         this.win,
         frame('term', at),
         camera(t, [
           [0, 860, 440, 1.85],
-          [26.6, 640, 400, 1.22],
+          [1.9, 640, 400, 1.22],
         ]),
       );
     },
   },
   {
-    from: 30,
+    from: 16.56,
     color: '#C9B8FF',
     html: `<h1 style="top:70px"></h1>${appWindow}
       <div class="msg"><b>Lena Fischer · CTO</b>is the demo stack up?</div>
@@ -219,11 +220,11 @@ const scenes = [
       this.messages = [...el.querySelectorAll('.msg')];
     },
     draw(t) {
-      this.title(t, 30.2);
-      place(this.win, enter(t, 30.1));
-      const shake = t > 34 ? Math.sin(t * 70) * 7 * Math.exp(-5 * (t - 34)) : 0;
+      this.title(t, 0.05, 0.1);
+      place(this.win, enter(t, 0));
+      const shake = t > 3.06 ? Math.sin(t * 70) * 7 * Math.exp(-5 * (t - 3.06)) : 0;
       this.win.style.transform += ` translateX(${shake}px)`;
-      const step = t < 31.8 ? 0 : t < 32.6 ? 1 : t < 33.3 ? 2 : t < 34 ? 3 : 4;
+      const step = t < 1.5 ? 0 : t < 2.04 ? 1 : t < 2.6 ? 2 : t < 3.06 ? 3 : 4;
       const start = [640, 330, 1.35];
       film(
         this.win,
@@ -231,11 +232,11 @@ const scenes = [
         step
           ? camera(t, [
               [0, 640, 330, 1.22],
-              [32, 900, 250, 1.4],
+              [1.4, 900, 250, 1.4],
             ])
           : start,
       );
-      [31, 32.5, 34].forEach((at, i) => {
+      [1.02, 2.04, 3.06].forEach((at, i) => {
         const k = pop(t, at);
         place(this.messages[i], {
           x: [90, 1180, 640][i],
@@ -248,7 +249,7 @@ const scenes = [
     },
   },
   {
-    from: 36,
+    from: 20.62,
     color: '#FFC6DA',
     html: `<h1 style="top:70px"></h1><h1 style="top:70px"></h1><canvas class="win" width="1040" height="700" style="left:110px;top:270px;width:1040px;height:700px;border-radius:40px"></canvas>
       <canvas class="phone" width="780" height="1688" style="left:1340px;top:270px"></canvas><div class="belts pill" style="top:900px;left:210px;right:auto;padding:22px 44px">${[
@@ -273,28 +274,28 @@ const scenes = [
       this.belts = [...this.row.children];
     },
     draw(t) {
-      this.one(t, 36.2);
-      this.two(t, 39);
-      this.a.style.opacity = 1 - between(t, 38.8, 0.15);
-      place(this.win, { ...enter(t, 36.1), rotate: -1.5 });
-      if (t < 39) film(this.win, frame('end', (t - 36.6) * 16), [640, 270, 1.35]);
-      else film(this.win, images.track[0], [360, 330, mix(1.25, 1.4, smooth(between(t, 39, 3)))]);
-      const r = pop(t, 39.4);
-      place(this.row, { y: (1 - r) * 200, opacity: between(t, 39.4, 0.1) });
+      this.one(t, 0.15);
+      this.two(t, 2.04);
+      this.a.style.opacity = 1 - between(t, 1.88, 0.15);
+      place(this.win, { ...enter(t, 0.05), rotate: -1.5 });
+      if (t < 2.04) film(this.win, frame('end', (t - 0.3) * 16), [640, 270, 1.35]);
+      else film(this.win, images.track[0], [360, 330, mix(1.25, 1.4, smooth(between(t, 2.04, 2)))]);
+      const r = pop(t, 2.25);
+      place(this.row, { y: (1 - r) * 200, opacity: between(t, 2.25, 0.1) });
       this.belts.forEach((belt, i) => {
-        const k = pop(t, 39.6 + i * 0.2);
+        const k = pop(t, 2.4 + i * 0.12);
         place(belt, {
           scale: k,
-          y: -14 * Math.max(0, Math.sin((t - 39.6 - i * 0.2) * 6)) * Math.exp(-(t - 39.6 - i * 0.2)),
+          y: -14 * Math.max(0, Math.sin((t - 2.4 - i * 0.12) * 6)) * Math.exp(-(t - 2.4 - i * 0.12)),
         });
       });
-      place(this.phone, { ...enter(t, 37.6), rotate: 3 });
+      place(this.phone, { ...enter(t, 0.8), rotate: 3 });
       const ctx = this.phone.getContext('2d');
-      ctx.drawImage(images[t < 39.4 ? 'phone-map' : 'phone-dojo'][0], 0, 0, 780, 1688);
+      ctx.drawImage(images[t < 2.3 ? 'phone-map' : 'phone-dojo'][0], 0, 0, 780, 1688);
     },
   },
   {
-    from: 42,
+    from: 24.66,
     color: '#FFFFFF',
     html: `<div data-plane>${icon('x-plane', 240)}</div><div class="word" style="top:400px;left:0;right:0;text-align:center">forward</div>
       <h1 style="top:575px;font-size:96px"></h1>
@@ -308,20 +309,22 @@ const scenes = [
       this.tracks = [...el.querySelectorAll(':scope > svg')];
     },
     draw(t) {
-      const k = spring((t - 42.1) / 1);
+      // The plane hops on the last three notes of the song.
+      const hop = [3.94, 4.45, 4.96].reduce((h, at) => h + 60 * Math.sin(Math.PI * between(t, at, 0.4)), 0);
+      const k = spring((t - 0.1) / 1);
       place(this.plane, {
         x: mix(-500, 840, k),
-        y: mix(500, 130, k) + Math.sin(t * 3) * 10,
+        y: mix(500, 130, k) + Math.sin(t * 3) * 10 - hop,
         rotate: mix(20, 0, k),
       });
-      const w = pop(t, 42.4);
-      place(this.word, { scale: 0.6 + 0.4 * w, opacity: between(t, 42.4, 0.1) });
-      this.line(t, 43, 0.25);
-      const p = pop(t, 44.5);
-      place(this.link, { scale: p, opacity: between(t, 44.5, 0.1) });
+      const w = pop(t, 0.35);
+      place(this.word, { scale: 0.6 + 0.4 * w, opacity: between(t, 0.35, 0.1) });
+      this.line(t, 0.7, 0.2);
+      const p = pop(t, 2.34);
+      place(this.link, { scale: p, opacity: between(t, 2.34, 0.1) });
       this.link.style.transform = `translateX(-50%) ${this.link.style.transform}`;
       this.tracks.forEach((s, i) => {
-        const q = pop(t, 43 + i * 0.125);
+        const q = pop(t, 1 + i * 0.13);
         const left = i % 2 === 0;
         const row = Math.floor(i / 2);
         place(s, {
@@ -377,6 +380,6 @@ async function prepare(sprite, shots) {
 function seek(t) {
   const current = scenes.findLast(s => s.from <= t);
   for (const scene of scenes) scene.el.style.display = scene === current ? '' : 'none';
-  current.draw(t);
+  current.draw(t - current.from);
   drawWipe(t);
 }

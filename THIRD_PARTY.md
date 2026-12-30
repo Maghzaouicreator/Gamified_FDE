@@ -14,6 +14,8 @@ FORWARD's own code and content are under the [MIT license](LICENSE). It ships wi
 
 Loaded from a CDN and not stored here: [CodeMirror 5](https://codemirror.net/5/) (MIT), and the fonts Instrument Serif, Inter and JetBrains Mono (SIL Open Font License).
 
+The music in `docs/media/forward.mp4` belongs to its rights holder. It is not covered by the MIT license, so do not reuse it.
+
 ## game-icons.net artists
 
 The icons were redrawn as pixel art by `scripts/sprite.py`.

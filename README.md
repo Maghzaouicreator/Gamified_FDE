@@ -8,7 +8,7 @@ Real Python and SQL, a simulated terminal for Git, Linux and Docker, and clients
 [![CI](https://github.com/Maghzaouicreator/Gamified_FDE/actions/workflows/ci.yml/badge.svg)](https://github.com/Maghzaouicreator/Gamified_FDE/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2BB673)](LICENSE)
 
-[**Play it**](https://claude.ai/artifact/DXg83vPajbAsSjKvTteu3S) · [**Watch the 48-second film**](docs/media/forward.mp4) · [**Add a lesson**](docs/adding-a-lesson.md)
+[**Play it**](https://claude.ai/artifact/DXg83vPajbAsSjKvTteu3S) · [**Watch the 31-second film**](docs/media/forward.mp4) · [**Add a lesson**](docs/adding-a-lesson.md)
 
 [![Preview of the FORWARD film. Click to watch it with sound.](docs/media/preview.gif)](docs/media/forward.mp4)
 
@@ -81,7 +81,7 @@ src/dojo/   Dojo: lesson engine, code runners, review deck; sim/ is the terminal
 content/    campaign.py, topics.json and one file per Dojo track
 scripts/    build, local server, pixel-art sprite generator
 tests/      content checks, simulator and code tests, browser tests in e2e/
-video/      the film as code: it plays the real app, then renders and scores itself
+video/      the film as code: it plays the real app, then renders itself
 ```
 
 ## Develop

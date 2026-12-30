@@ -10,6 +10,7 @@ const out = here + 'out/';
 fs.mkdirSync(out, { recursive: true });
 const sprite = fs.readFileSync(here + '../web/sprite.svg', 'utf8');
 const shots = JSON.parse(fs.readFileSync(here + 'footage/shots.json', 'utf8'));
+const music = process.env.MUSIC; // an audio file you have the rights to use; without it the film is silent
 const browser = await launch();
 
 async function stage() {
@@ -31,7 +32,7 @@ if (stills.length) {
   const { duration, fps } = await probe.evaluate(() => ({ duration: DURATION, fps: FPS }));
   await probe.close();
   const parts = 4;
-  const frames = duration * fps;
+  const frames = Math.round(duration * fps);
   await Promise.all(
     Array.from({ length: parts }, async (_, n) => {
       const page = await stage();
@@ -51,7 +52,14 @@ if (stills.length) {
     out + 'parts.txt',
     Array.from({ length: parts }, (_, n) => `file part-${n}.mp4`).join('\n'),
   );
-  const join = `-y -loglevel error -f concat -safe 0 -i ${out}parts.txt -i ${out}score.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart`;
-  execFileSync('ffmpeg', [...join.split(' '), out + 'forward.mp4'], { stdio: 'inherit' });
+  const join = `-y -loglevel error -f concat -safe 0 -i ${out}parts.txt`.split(' ');
+  if (music)
+    join.push(
+      '-i',
+      music,
+      ...`-map 0:v -map 1:a -af afade=t=out:st=${duration - 0.7}:d=0.7 -c:a aac -b:a 192k`.split(' '),
+    );
+  join.push('-c:v', 'copy', '-t', String(duration), '-movflags', '+faststart', out + 'forward.mp4');
+  execFileSync('ffmpeg', join, { stdio: 'inherit' });
 }
 await browser.close();
