@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Keep GitHub's language stats and diffs about the code people write
+web/py/** linguist-vendored
+web/app.js linguist-generated
+web/dojo.js linguist-generated
+web/data.json linguist-generated
+web/dojo.json linguist-generated
+web/sprite.svg linguist-generated

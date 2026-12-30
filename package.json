@@ -3,6 +3,25 @@
   "version": "1.0.0",
   "private": true,
   "description": "FORWARD: a gamified way to learn Forward Deployed Engineering, with real code, SQL and terminal practice in the browser.",
+  "keywords": [
+    "forward-deployed-engineer",
+    "fde",
+    "gamification",
+    "learn-to-code",
+    "interactive-learning",
+    "ai-engineering",
+    "llm",
+    "python",
+    "sql",
+    "docker",
+    "git",
+    "spaced-repetition"
+  ],
+  "homepage": "https://claude.ai/artifact/DXg83vPajbAsSjKvTteu3S",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maghzaouicreator/Gamified_FDE.git"
+  },
   "license": "MIT",
   "type": "module",
   "engines": {

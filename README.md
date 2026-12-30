@@ -1,9 +1,9 @@
 <div align="center">
 
-# forward
+# FORWARD: learn Forward Deployed Engineering by doing
 
-**Learn Forward Deployed Engineering like a game.**<br>
-Real Python and SQL, a simulated terminal for Git, Linux and Docker, and clients who message you while the clock runs.
+**A free, open-source game that trains the skills of a Forward Deployed Engineer (FDE).**<br>
+Write real Python and SQL, practise Git, Linux and Docker in a simulated terminal, build with LLMs, and handle clients who message you while the clock runs.
 
 [![CI](https://github.com/Maghzaouicreator/Gamified_FDE/actions/workflows/ci.yml/badge.svg)](https://github.com/Maghzaouicreator/Gamified_FDE/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2BB673)](LICENSE)
